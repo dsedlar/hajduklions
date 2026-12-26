@@ -206,9 +206,17 @@ export default function Home() {
               PRACTICES
             </p>
             <h3 className="font-display mt-2 text-2xl tracking-wide">
-              {siteConfig.practices.window}
+              {siteConfig.practices.label}
             </h3>
-            <p className="mt-3 text-white/75">{siteConfig.practices.detail}</p>
+            <p className="mt-3 text-lg font-semibold text-paper">
+              {siteConfig.practices.days}, {siteConfig.practices.time}
+            </p>
+            <p className="mt-3 text-white/80">
+              {siteConfig.gym.name} ({siteConfig.gym.address})
+            </p>
+            <p className="mt-2 text-sm text-white/70">
+              {siteConfig.practices.window}. {siteConfig.practices.note}
+            </p>
           </article>
 
           <div id="tournaments" className="mt-10 scroll-mt-28">

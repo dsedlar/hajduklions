@@ -23,7 +23,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Spring 2027 primary and makeup tryout dates with U14 and U17 session times
 - Tryout gym venue, address, and venue-only footnote
 - Tryout fee (`$10 per player`) and payment note
-- Practice window
+- Practice days, times, and gym confirmation note
 - 2027 Big Shots tournament slate for U14 and U17
 - About Us staff names, roles, and bio placeholders
 - Roster fee placeholder

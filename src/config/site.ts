@@ -73,9 +73,11 @@ export const siteConfig = {
   },
 
   practices: {
+    label: "Practices (U14 & U17)",
+    days: "Mondays & Wednesdays",
+    time: "7:00 – 8:30 PM",
     window: "March–May 2027",
-    detail:
-      "Weekly practices in Lynchburg after rosters are set. Exact nights and gym posted with team assignments.",
+    note: "Subject to final gym confirmation.",
   },
 
   tournaments: {
