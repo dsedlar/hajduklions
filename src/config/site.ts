@@ -126,6 +126,7 @@ export const siteConfig = {
     href: "/lynchburg-spring-classic",
     dates: "Saturday–Sunday, March 20–21, 2027",
     venueStatus: "Pending Venue Confirmation",
+    tentativeNote: "Dates and events are tentative and subject to change.",
     format: {
       teamCap: "32-team cap",
       divisionsLabel: "4 divisions (Boys 12U–17U)",
@@ -152,8 +153,9 @@ export const siteConfig = {
   },
 
   tournaments: {
-    heading: "2027 Tournament Schedule",
+    heading: "Tentative Tournament Schedule",
     audience: "U14 & U17 Boys",
+    tentativeNote: "Dates and events are tentative and subject to change.",
     note: "Lynchburg Spring Classic team fees are listed on the event page. Big Shots dates are subject to final registration confirmation. Big Shots registration links and fees are not live yet.",
     events: [
       {
@@ -294,7 +296,7 @@ export const siteConfig = {
       {
         question: "What is the practice and tournament commitment?",
         answer:
-          "Both teams practice together Mondays and Wednesdays from 7:00–8:30 PM in Lynchburg, with weekend tournament play across our 6 Big Shots events in Virginia and North Carolina plus the March 20–21 Lynchburg Spring Classic. Multi-sport athletes are welcome — just communicate conflicts with your coach early.",
+          "Both teams practice together Mondays and Wednesdays from 7:00–8:30 PM in Lynchburg, with weekend tournament play across our Tentative Tournament Schedule: 6 Big Shots events in Virginia and North Carolina plus the March 20–21 Lynchburg Spring Classic. Tournament dates and events are tentative and subject to change. Multi-sport athletes are welcome — just communicate conflicts with your coach early.",
       },
       {
         question: "What is your playing time philosophy?",

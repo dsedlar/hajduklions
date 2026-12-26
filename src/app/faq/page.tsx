@@ -38,6 +38,25 @@ export default function FaqPage() {
           <div className="mt-8">
             <HandbookDownload />
           </div>
+          <article className="mt-8 rounded-sm border border-white/10 bg-panel p-5 sm:p-6">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              TENTATIVE TOURNAMENT SCHEDULE
+            </p>
+            <h2 className="font-display mt-2 text-2xl tracking-wide text-paper sm:text-3xl">
+              {siteConfig.tournaments.heading}
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-6 text-white/75 sm:text-base">
+              {siteConfig.tournaments.tentativeNote} Spring 2027 weekend play
+              for U14 and U17 follows the dates listed on the homepage,
+              including the Lynchburg Spring Classic.
+            </p>
+            <Link
+              href="/#tournaments"
+              className="mt-4 inline-flex text-sm font-bold text-crimson underline-offset-4 hover:underline"
+            >
+              View Tentative Tournament Schedule
+            </Link>
+          </article>
         </div>
       </section>
 
