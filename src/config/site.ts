@@ -80,6 +80,24 @@ export const siteConfig = {
     note: "Subject to final gym confirmation.",
   },
 
+  lynchburgSpringClassic: {
+    name: "Lynchburg Spring Classic",
+    navLabel: "Lynchburg Spring Classic",
+    href: "/lynchburg-spring-classic",
+    dates: "Saturday–Sunday, March 20–21, 2027",
+    venueStatus: "Pending Venue Confirmation",
+    format:
+      "Boys youth & high school AAU divisions (e.g., 12U, 13U, 14U, 15U, 16U, 17U), 3-game guarantee (pool play Saturday, championship brackets Sunday), certified officials, athletic trainer on-site",
+    divisions: ["12U", "13U", "14U", "15U", "16U", "17U"] as const,
+    entryFee: {
+      amount: "$325 per team",
+      discountNote: "Multi-team club discounts available",
+      registrationNote:
+        "Registration opening soon — no payment collected online yet",
+    },
+    registrationWebhookUrl: "",
+  },
+
   tournaments: {
     heading: "2027 Tournament Schedule",
     audience: "U14 & U17 Boys",
@@ -88,10 +106,11 @@ export const siteConfig = {
       {
         dates: "Mar 20–21, 2027",
         days: "Sat–Sun",
-        name: "Lynchburg Spring Tip-Off Shootout",
+        name: "Lynchburg Spring Classic",
         venue: "Hosted Event · Philip L. Van Every Athletic Center",
         location: "Lynchburg, VA",
         status: "Pending Venue Approval",
+        href: "/lynchburg-spring-classic",
       },
       {
         dates: "Mar 26–27, 2027",
@@ -187,11 +206,13 @@ export const siteConfig = {
 export type AgeGroup = (typeof siteConfig.ageGroups)[number];
 export type Position = (typeof siteConfig.positions)[number]["value"];
 export type GraduationYear = (typeof siteConfig.graduationYears)[number];
+export type TipOffDivision = (typeof siteConfig.lynchburgSpringClassic.divisions)[number];
 
 export const navLinks = [
   { href: "/#teams", label: "Teams" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/#tryouts", label: "Tryouts" },
+  { href: "/lynchburg-spring-classic", label: "Lynchburg Spring Classic" },
   { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },
 ] as const;

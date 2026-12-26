@@ -25,6 +25,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Tryout fee (`$10 per player`) and payment note
 - Practice days, times, and gym confirmation note
 - 2027 tournament schedule, including the hosted Lynchburg shootout and Big Shots slate
+- Lynchburg Spring Classic event details, divisions, and team entry fee
 - About Us staff names, roles, and bio placeholders
 - Roster fee placeholder
 - Contact email (`info@hajduklions.com` until the live inbox is ready)
@@ -55,6 +56,7 @@ In the Vercel project: **Settings → Environment Variables**
 | Name | Value |
 | --- | --- |
 | `REGISTRATION_WEBHOOK_URL` | Your Formspree, Zapier, Make, or custom HTTPS endpoint |
+| `TOURNAMENT_REGISTRATION_WEBHOOK_URL` | Optional separate endpoint for `/lynchburg-spring-classic` team registrations. Falls back to `REGISTRATION_WEBHOOK_URL` if empty. |
 
 Redeploy after saving.
 

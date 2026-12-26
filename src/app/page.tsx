@@ -234,30 +234,54 @@ export default function Home() {
             </p>
 
             <ol className="mt-6 grid gap-4 md:grid-cols-2">
-              {siteConfig.tournaments.events.map((event, index) => (
-                <li
-                  key={`${event.dates}-${event.name}`}
-                  className="rounded-sm border border-white/10 bg-panel p-5 sm:p-6"
-                >
-                  <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                    WEEKEND {index + 1}
-                    {event.days ? ` • ${event.days.toUpperCase()}` : ""}
-                  </p>
-                  <p className="mt-2 text-lg font-semibold text-paper">
-                    {event.dates}
-                  </p>
-                  <h4 className="font-display mt-2 text-2xl tracking-wide text-paper">
-                    {event.name}
-                  </h4>
-                  <p className="mt-3 text-sm text-white/75">
-                    {event.venue}
-                    {event.location ? ` · ${event.location}` : ""}
-                  </p>
-                  {"status" in event && event.status ? (
-                    <p className="mt-2 text-sm italic text-white/60">{event.status}</p>
-                  ) : null}
-                </li>
-              ))}
+              {siteConfig.tournaments.events.map((event, index) => {
+                const href = "href" in event ? event.href : undefined;
+                const card = (
+                  <>
+                    <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                      WEEKEND {index + 1}
+                      {event.days ? ` • ${event.days.toUpperCase()}` : ""}
+                    </p>
+                    <p className="mt-2 text-lg font-semibold text-paper">
+                      {event.dates}
+                    </p>
+                    <h4 className="font-display mt-2 text-2xl tracking-wide text-paper">
+                      {event.name}
+                    </h4>
+                    <p className="mt-3 text-sm text-white/75">
+                      {event.venue}
+                      {event.location ? ` · ${event.location}` : ""}
+                    </p>
+                    {"status" in event && event.status ? (
+                      <p className="mt-2 text-sm italic text-white/60">
+                        {event.status}
+                      </p>
+                    ) : null}
+                    {href ? (
+                      <p className="mt-4 text-sm font-bold text-crimson">
+                        View event & team registration →
+                      </p>
+                    ) : null}
+                  </>
+                );
+
+                return (
+                  <li key={`${event.dates}-${event.name}`}>
+                    {href ? (
+                      <Link
+                        href={href}
+                        className="block h-full rounded-sm border border-crimson/40 bg-panel p-5 transition hover:border-crimson sm:p-6"
+                      >
+                        {card}
+                      </Link>
+                    ) : (
+                      <div className="h-full rounded-sm border border-white/10 bg-panel p-5 sm:p-6">
+                        {card}
+                      </div>
+                    )}
+                  </li>
+                );
+              })}
             </ol>
           </div>
 
