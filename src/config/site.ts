@@ -86,14 +86,27 @@ export const siteConfig = {
     href: "/lynchburg-spring-classic",
     dates: "Saturday–Sunday, March 20–21, 2027",
     venueStatus: "Pending Venue Confirmation",
-    format:
-      "Boys youth & high school AAU divisions (e.g., 12U, 13U, 14U, 15U, 16U, 17U), 3-game guarantee (pool play Saturday, championship brackets Sunday), certified officials, athletic trainer on-site",
+    format: {
+      teamCap: "32-team cap",
+      divisionsLabel: "4 divisions (Boys 12U–17U)",
+      courts: "3 full-size courts",
+      guarantee:
+        "3-game guarantee (pool play Saturday, championship brackets Sunday)",
+      extras: "Certified officials, athletic trainer on-site",
+    },
     divisions: ["12U", "13U", "14U", "15U", "16U", "17U"] as const,
     entryFee: {
-      amount: "$325 per team",
-      discountNote: "Multi-team club discounts available",
+      standard: "$275 standard",
+      discounted:
+        "$250 early-bird or multi-team (2+ teams from the same club)",
+      ageBased:
+        "Optional age-based pricing: $250 for 14U & under / $300 for 15U–17U, $25 off multi-team",
       registrationNote:
         "Registration opening soon — no payment collected online yet",
+    },
+    spectatorGate: {
+      daily: "$15/day",
+      weekend: "$20–$25 weekend pass",
     },
     registrationWebhookUrl: "",
   },
@@ -101,7 +114,7 @@ export const siteConfig = {
   tournaments: {
     heading: "2027 Tournament Schedule",
     audience: "U14 & U17 Boys",
-    note: "Dates are subject to final registration confirmation. Registration links and fees are not live yet.",
+    note: "Lynchburg Spring Classic team fees are listed on the event page. Big Shots dates are subject to final registration confirmation. Big Shots registration links and fees are not live yet.",
     events: [
       {
         dates: "Mar 20–21, 2027",
@@ -109,7 +122,7 @@ export const siteConfig = {
         name: "Lynchburg Spring Classic",
         venue: "Hosted Event · Philip L. Van Every Athletic Center",
         location: "Lynchburg, VA",
-        status: "Pending Venue Approval",
+        status: "Pending Venue Confirmation",
         href: "/lynchburg-spring-classic",
       },
       {
@@ -164,28 +177,33 @@ export const siteConfig = {
     director: {
       name: "Darko Sedlar",
       role: "Program Director",
-      bio: "[Director bio placeholder — update in src/config/site.ts]",
+      /** Replace with the published director bio before launch. */
+      bio: "Bio coming soon.",
     },
     coaches: [
       {
         name: "Dexter Harris",
         role: "Coach",
-        bio: "[Coach bio placeholder — update in src/config/site.ts]",
+        /** Replace with the published coach bio before launch. */
+        bio: "Bio coming soon.",
       },
       {
         name: "Jaelin Llewellyn",
         role: "Coach",
-        bio: "[Coach bio placeholder — update in src/config/site.ts]",
+        /** Replace with the published coach bio before launch. */
+        bio: "Bio coming soon.",
       },
       {
         name: "Coach TBD",
         role: "Assistant Coach",
-        bio: "[Assistant coach slot #3 placeholder — update in src/config/site.ts]",
+        /** Replace with the hired assistant coach name and bio. */
+        bio: "Bio coming soon.",
       },
       {
         name: "Coach TBD",
         role: "Assistant Coach",
-        bio: "[Assistant coach slot #4 placeholder — update in src/config/site.ts]",
+        /** Replace with the hired assistant coach name and bio. */
+        bio: "Bio coming soon.",
       },
     ],
   },
@@ -206,7 +224,7 @@ export const siteConfig = {
 export type AgeGroup = (typeof siteConfig.ageGroups)[number];
 export type Position = (typeof siteConfig.positions)[number]["value"];
 export type GraduationYear = (typeof siteConfig.graduationYears)[number];
-export type TipOffDivision = (typeof siteConfig.lynchburgSpringClassic.divisions)[number];
+export type ClassicDivision = (typeof siteConfig.lynchburgSpringClassic.divisions)[number];
 
 export const navLinks = [
   { href: "/#teams", label: "Teams" },

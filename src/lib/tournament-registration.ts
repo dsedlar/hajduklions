@@ -1,4 +1,4 @@
-import { siteConfig, type TipOffDivision } from "@/config/site";
+import { siteConfig, type ClassicDivision } from "@/config/site";
 
 export type TournamentRegistrationInput = {
   clubName: string;
@@ -15,7 +15,7 @@ export type TournamentRegistrationInput = {
 export type TournamentRegistrationPayload = {
   clubName: string;
   teamName: string;
-  divisions: TipOffDivision[];
+  divisions: ClassicDivision[];
   coachName: string;
   coachEmail: string;
   coachPhone: string;
@@ -48,8 +48,8 @@ export function validateTournamentRegistration(
   const notes = input.notes.trim();
   const teamCount = Number(input.teamCount);
   const divisions = input.divisions.filter((division) =>
-    siteConfig.lynchburgSpringClassic.divisions.includes(division as TipOffDivision),
-  ) as TipOffDivision[];
+    siteConfig.lynchburgSpringClassic.divisions.includes(division as ClassicDivision),
+  ) as ClassicDivision[];
 
   if (clubName.length < 2) {
     errors.clubName = "Enter the club or organization name.";

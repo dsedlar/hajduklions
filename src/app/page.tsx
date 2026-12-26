@@ -89,7 +89,8 @@ export default function Home() {
           </h2>
           <p className="mt-4 max-w-2xl text-white/75">
             Two Spring 2027 rosters, led by {siteConfig.coachName} and experienced
-            varsity coaching staff. Each team is limited to {siteConfig.rosterSize}.
+            varsity coaching staff. Each team is limited to {siteConfig.rosterSize}.{" "}
+            {siteConfig.fee}.
           </p>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">

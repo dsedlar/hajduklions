@@ -24,8 +24,8 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Tryout gym venue, address, and venue-only footnote
 - Tryout fee (`$10 per player`) and payment note
 - Practice days, times, and gym confirmation note
-- 2027 tournament schedule, including the hosted Lynchburg shootout and Big Shots slate
-- Lynchburg Spring Classic event details, divisions, and team entry fee
+- 2027 tournament schedule, including the hosted Lynchburg Spring Classic and Big Shots slate
+- Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
 - About Us staff names, roles, and bio placeholders
 - Roster fee placeholder
 - Contact email (`info@hajduklions.com` until the live inbox is ready)

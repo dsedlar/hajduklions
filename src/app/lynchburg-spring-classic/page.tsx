@@ -58,35 +58,54 @@ export default function LynchburgSpringClassicPage() {
 
             <article className="rounded-sm border border-white/10 bg-panel p-6 md:col-span-2">
               <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                FORMAT
+                FORMAT & CAPACITY
               </p>
-              <p className="mt-3 text-white/80">
-                {siteConfig.lynchburgSpringClassic.format}
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                <li className="text-white/80">
+                  {siteConfig.lynchburgSpringClassic.format.teamCap}
+                </li>
+                <li className="text-white/80">
+                  {siteConfig.lynchburgSpringClassic.format.divisionsLabel}
+                </li>
+                <li className="text-white/80">
+                  {siteConfig.lynchburgSpringClassic.format.courts}
+                </li>
+                <li className="text-white/80">
+                  {siteConfig.lynchburgSpringClassic.format.guarantee}
+                </li>
+              </ul>
+              <p className="mt-4 text-sm text-white/60">
+                {siteConfig.lynchburgSpringClassic.format.extras}
               </p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {siteConfig.lynchburgSpringClassic.divisions.map((division) => (
-                  <span
-                    key={division}
-                    className="rounded-sm border border-white/15 px-3 py-1 text-sm font-semibold text-paper"
-                  >
-                    {division}
-                  </span>
-                ))}
-              </div>
             </article>
 
-            <article className="rounded-sm border border-crimson/40 bg-panel p-6 md:col-span-2">
+            <article className="rounded-sm border border-crimson/40 bg-panel p-6">
               <p className="text-xs font-bold tracking-[0.16em] text-crimson">
                 TEAM ENTRY FEE
               </p>
               <h2 className="font-display mt-2 text-3xl tracking-wide text-paper">
-                {siteConfig.lynchburgSpringClassic.entryFee.amount}
+                {siteConfig.lynchburgSpringClassic.entryFee.standard}
               </h2>
               <p className="mt-3 text-white/80">
-                {siteConfig.lynchburgSpringClassic.entryFee.discountNote}
+                {siteConfig.lynchburgSpringClassic.entryFee.discounted}
               </p>
-              <p className="mt-2 text-sm italic text-white/60">
+              <p className="mt-3 text-sm text-white/70">
+                {siteConfig.lynchburgSpringClassic.entryFee.ageBased}
+              </p>
+              <p className="mt-3 text-sm italic text-white/60">
                 {siteConfig.lynchburgSpringClassic.entryFee.registrationNote}
+              </p>
+            </article>
+
+            <article className="rounded-sm border border-white/10 bg-panel p-6">
+              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                SPECTATOR GATE
+              </p>
+              <h2 className="font-display mt-2 text-3xl tracking-wide text-paper">
+                {siteConfig.lynchburgSpringClassic.spectatorGate.daily}
+              </h2>
+              <p className="mt-3 text-white/80">
+                {siteConfig.lynchburgSpringClassic.spectatorGate.weekend}
               </p>
             </article>
           </div>
