@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { HandbookDownload } from "@/components/HandbookDownload";
+import { PaymentPlaceholder } from "@/components/PaymentPlaceholder";
+import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
 import { RegisterForm } from "@/components/RegisterForm";
 import { SiteShell } from "@/components/SiteShell";
 import { siteConfig } from "@/config/site";
@@ -24,6 +27,14 @@ export default function RegisterPage() {
             {siteConfig.coachName} and staff will follow up with check-in
             details and next steps.
           </p>
+
+          <div className="mt-6">
+            <HandbookDownload />
+          </div>
+
+          <div className="mt-6">
+            <PhilosophyBlurb compact />
+          </div>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <article className="rounded-sm border border-crimson/40 bg-panel p-5">
@@ -96,6 +107,10 @@ export default function RegisterPage() {
             <p className="mt-2 text-sm text-white/80">{siteConfig.gym.address}</p>
             <p className="mt-3 text-sm text-white/60">{siteConfig.gym.footnote}</p>
           </article>
+
+          <div className="mt-4">
+            <PaymentPlaceholder />
+          </div>
 
           <div className="mt-8">
             <RegisterForm />

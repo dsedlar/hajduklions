@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
 import { SiteShell } from "@/components/SiteShell";
 import { registrationHref, siteConfig } from "@/config/site";
 
@@ -78,6 +79,12 @@ export default function Home() {
               priority
             />
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-white/10">
+        <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+          <PhilosophyBlurb />
         </div>
       </section>
 

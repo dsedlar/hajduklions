@@ -37,6 +37,43 @@ export const siteConfig = {
     note: "Payable at check-in or via payment link once confirmed.",
   },
 
+  parentHandbook: {
+    href: "/Hajduk-Lions-Parent-Handbook.pdf",
+    label: "Download Parent Handbook (PDF)",
+  },
+
+  /**
+   * Stripe payment links. Leave empty for test/placeholder mode.
+   * Empty URLs never collect live charges and never send families to a 404.
+   */
+  tryoutPaymentUrl: "",
+  tuitionPaymentUrl: "",
+  payments: {
+    heading: "Online Payments (Stripe — Test / Pre-Launch Mode)",
+    placeholderNote:
+      "Online Stripe checkout is in test/placeholder mode — no live charges are collected yet. Live payment links activate once registration opens.",
+    tryoutLabel: "Pay $10 Tryout Fee",
+    tuitionLabel: "Pay $800 Spring 2027 Season Tuition",
+  },
+
+  philosophy: {
+    eyebrow: "OUR PHILOSOPHY",
+    heading: "Skill-First Development",
+    summary:
+      "Hajduk Lions builds complete basketball players through purposeful skill work first. High-level competition and exposure are the natural result of that work, not a substitute for it.",
+    method:
+      "Our training method is the Eastern European development approach, with daily emphasis on footwork, ballhandling, shooting mechanics, basketball IQ, and decision-making under pressure.",
+    skills: [
+      "Footwork",
+      "Ballhandling",
+      "Shooting mechanics",
+      "Basketball IQ",
+      "Decision-making under pressure",
+    ],
+    credit:
+      "Program Director Coach Darko Sedlar brings an Eastern European basketball background and a proven track record developing players and sending multiple athletes on to play college basketball.",
+  },
+
   social: {
     instagram: "",
     facebook: "",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { HandbookDownload } from "@/components/HandbookDownload";
 import { SiteShell } from "@/components/SiteShell";
 import { registrationHref, siteConfig } from "@/config/site";
 
@@ -34,6 +35,9 @@ export default function FaqPage() {
             </a>
             .
           </p>
+          <div className="mt-8">
+            <HandbookDownload />
+          </div>
         </div>
       </section>
 

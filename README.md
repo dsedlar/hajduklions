@@ -23,7 +23,9 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Spring 2027 primary and makeup tryout dates with U14 and U17 session times
 - Tryout gym venue, address, and venue-only footnote
 - Tryout fee (`$10 per player`) and payment note
+- Stripe payment links (`tryoutPaymentUrl` and `tuitionPaymentUrl`). Leave both empty for test/placeholder mode so no live charges are collected.
 - Spring 2027 season tuition (`$800`) and the public scholarship note
+- Parent handbook PDF at `public/Hajduk-Lions-Parent-Handbook.pdf`
 - Practice days, times, and gym confirmation note
 - 2027 tournament schedule, including the hosted Lynchburg Spring Classic and Big Shots slate
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
