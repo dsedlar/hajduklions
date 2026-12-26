@@ -50,8 +50,9 @@ export default function Home() {
               {siteConfig.tagline}
             </p>
             <p className="mt-4 max-w-xl text-base text-white/70">
-              Family-owned travel basketball led by {siteConfig.coachName} and
-              experienced varsity coaching staff. Limited {siteConfig.rosterSize}.
+              Travel basketball run by experienced coaches with proven results
+              and a focus on player development, led by {siteConfig.coachName}{" "}
+              and varsity coaching staff. Limited {siteConfig.rosterSize}.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link

@@ -213,7 +213,7 @@ export const siteConfig = {
   about: {
     heading: "About Us",
     intro:
-      "Hajduk Lions Spring AAU is a family-owned boys travel basketball program in Lynchburg, VA, focused on U14 and U17 player development and regional competition.",
+      "Hajduk Lions Spring AAU is a boys travel basketball program in Lynchburg, VA, run by experienced coaches with proven results and a focus on U14 and U17 player development and regional competition.",
     director: {
       name: "Darko Sedlar",
       role: "Program Director",

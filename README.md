@@ -1,6 +1,6 @@
 # Hajduk Lions Spring AAU
 
-Family-owned boys U14 and U17 travel basketball in Lynchburg, VA. This is a Next.js App Router site ready to connect to Vercel.
+Boys U14 and U17 travel basketball in Lynchburg, VA, run by experienced coaches with proven results and a focus on player development. This is a Next.js App Router site ready to connect to Vercel.
 
 ## Local development
 
