@@ -109,7 +109,9 @@ export function RegisterForm() {
               .map((session) => `${session.group} ${session.time}`)
               .join("; ")}
             . Tryout fee: {siteConfig.tryoutFee.amount}. {siteConfig.tryoutFee.note}{" "}
-            Location: {siteConfig.gym.name}, {siteConfig.gym.address}.
+            {siteConfig.seasonTuition.label}: {siteConfig.seasonTuition.amount}.{" "}
+            {siteConfig.seasonTuition.scholarshipNote}. Location:{" "}
+            {siteConfig.gym.name}, {siteConfig.gym.address}.
           </li>
           <li>
             Questions? Email{" "}

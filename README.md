@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Registration lives at [http://localhost:3000/register](http://localhost:3000/register).
+Open [http://localhost:3000](http://localhost:3000). Registration lives at [http://localhost:3000/register](http://localhost:3000/register). The unlisted post-roster scholarship page is `/scholarship-apply` and is not linked from the public site.
 
 ```bash
 npm run lint
@@ -23,11 +23,11 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Spring 2027 primary and makeup tryout dates with U14 and U17 session times
 - Tryout gym venue, address, and venue-only footnote
 - Tryout fee (`$10 per player`) and payment note
+- Spring 2027 season tuition (`$800`) and the public scholarship note
 - Practice days, times, and gym confirmation note
 - 2027 tournament schedule, including the hosted Lynchburg Spring Classic and Big Shots slate
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
 - About Us staff names, roles, and bio placeholders
-- Roster fee placeholder
 - Contact email (`info@hajduklions.com` until the live inbox is ready)
 - Social handles
 - Optional external registration URL
@@ -57,6 +57,7 @@ In the Vercel project: **Settings → Environment Variables**
 | --- | --- |
 | `REGISTRATION_WEBHOOK_URL` | Your Formspree, Zapier, Make, or custom HTTPS endpoint |
 | `TOURNAMENT_REGISTRATION_WEBHOOK_URL` | Optional separate endpoint for `/lynchburg-spring-classic` team registrations. Falls back to `REGISTRATION_WEBHOOK_URL` if empty. |
+| `SCHOLARSHIP_WEBHOOK_URL` | Optional separate endpoint for unlisted `/scholarship-apply` submissions. Falls back to `REGISTRATION_WEBHOOK_URL` if empty. |
 
 Redeploy after saving.
 

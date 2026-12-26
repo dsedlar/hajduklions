@@ -73,6 +73,21 @@ export default function RegisterPage() {
 
           <article className="mt-4 rounded-sm border border-white/10 bg-panel p-5">
             <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              SEASON TUITION
+            </p>
+            <p className="mt-2 text-lg font-semibold text-paper">
+              {siteConfig.seasonTuition.amount}
+            </p>
+            <p className="mt-2 text-sm text-white/70">
+              {siteConfig.seasonTuition.label}
+            </p>
+            <p className="mt-2 text-sm text-white/60">
+              {siteConfig.seasonTuition.scholarshipNote}
+            </p>
+          </article>
+
+          <article className="mt-4 rounded-sm border border-white/10 bg-panel p-5">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
               LOCATION
             </p>
             <p className="mt-2 text-lg font-semibold text-paper">

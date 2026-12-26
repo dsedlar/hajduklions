@@ -26,8 +26,11 @@ export const siteConfig = {
       "Hajduk Lions is an independent youth basketball club; Philip L. Van Every Athletic Center is listed as a gym venue only.",
   },
 
-  /** Placeholder roster fee — replace with the published Spring 2027 amount. */
-  fee: "Spring 2027 roster fee announced with tryout confirmation",
+  seasonTuition: {
+    amount: "$800",
+    label: "Spring 2027 season tuition",
+    scholarshipNote: "Scholarships available — ask us",
+  },
 
   tryoutFee: {
     amount: "$10 per player",
@@ -208,6 +211,19 @@ export const siteConfig = {
     ],
   },
 
+  scholarship: {
+    incomeRanges: [
+      "Under $50,000",
+      "$50,000–$75,000",
+      "$75,000–$100,000",
+      "$100,000–$150,000",
+      "Over $150,000",
+      "Prefer not to say",
+    ] as const,
+    divisions: ["U14", "U17"] as const,
+    webhookUrl: "",
+  },
+
   graduationYears: [2028, 2029, 2030, 2031, 2032] as const,
 
   ageGroups: ["U14 Boys", "U17 Boys"] as const,
@@ -225,6 +241,8 @@ export type AgeGroup = (typeof siteConfig.ageGroups)[number];
 export type Position = (typeof siteConfig.positions)[number]["value"];
 export type GraduationYear = (typeof siteConfig.graduationYears)[number];
 export type ClassicDivision = (typeof siteConfig.lynchburgSpringClassic.divisions)[number];
+export type ScholarshipDivision = (typeof siteConfig.scholarship.divisions)[number];
+export type ScholarshipIncomeRange = (typeof siteConfig.scholarship.incomeRanges)[number];
 
 export const navLinks = [
   { href: "/#teams", label: "Teams" },
