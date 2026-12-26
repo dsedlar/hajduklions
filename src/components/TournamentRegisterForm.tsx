@@ -114,7 +114,7 @@ export function TournamentRegisterForm() {
             {siteConfig.lynchburgSpringClassic.venueStatus}.
           </li>
           <li>
-            No payment is collected online yet. {siteConfig.lynchburgSpringClassic.entryFee.registrationNote}.
+            {siteConfig.lynchburgSpringClassic.entryFee.registrationNote}.
           </li>
           <li>
             Questions? Email{" "}
