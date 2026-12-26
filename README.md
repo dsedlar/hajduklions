@@ -1,1 +1,98 @@
-# hajduklions
+# Hajduk Lions Spring AAU
+
+Family-owned boys U14 and U17 travel basketball in Lynchburg, VA. This is a Next.js App Router site ready to connect to Vercel.
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). Registration lives at [http://localhost:3000/register](http://localhost:3000/register).
+
+```bash
+npm run lint
+npm run build
+```
+
+## Edit dates, gym, fee, and contact in seconds
+
+Open [`src/config/site.ts`](src/config/site.ts). That file holds:
+
+- Spring 2027 tryout dates and TBD times
+- Practice and tournament windows
+- Gym location and fee placeholders
+- Contact email (`info@hajduklions.com` until the live inbox is ready)
+- Social handles
+- Optional external registration URL
+
+Save, commit, and push. Vercel will rebuild from `main` after you connect the repo.
+
+## Connect to Vercel
+
+1. Go to [https://vercel.com/new](https://vercel.com/new).
+2. Import `dsedlar/hajduklions`.
+3. Keep the default Next.js settings (`npm run build`).
+4. Add environment variables if you want registrations delivered automatically (below).
+5. Deploy. Do not buy a domain from this repo; attach one later in the Vercel dashboard if you want.
+
+## Plug in registration delivery
+
+The form posts to `src/app/api/register/route.ts`. The API validates every required field, then:
+
+1. Forwards the registration if a webhook URL is configured.
+2. Otherwise returns a verified confirmation so the site still works before email is wired.
+
+### Option A — Vercel environment variable (recommended)
+
+In the Vercel project: **Settings → Environment Variables**
+
+| Name | Value |
+| --- | --- |
+| `REGISTRATION_WEBHOOK_URL` | Your Formspree, Zapier, Make, or custom HTTPS endpoint |
+
+Redeploy after saving.
+
+You can also put a fallback URL in `siteConfig.registrationWebhookUrl`, but the environment variable is preferred so the destination stays out of git.
+
+### Option B — Formspree
+
+1. Create a form at [https://formspree.io](https://formspree.io).
+2. Copy the form endpoint, for example `https://formspree.io/f/xxxxxxxx`.
+3. Set `REGISTRATION_WEBHOOK_URL` to that endpoint in Vercel.
+4. Submit a test registration from `/register` and confirm it arrives in Formspree.
+
+The API sends JSON with `Accept: application/json`, which Formspree accepts.
+
+### Option C — Resend
+
+Resend is an email API, not a drop-in form webhook. Two clean paths:
+
+1. Point `REGISTRATION_WEBHOOK_URL` at a small serverless function or Zapier/Make step that receives the JSON and sends mail through Resend.
+2. Or extend `src/app/api/register/route.ts` to call the Resend API with `RESEND_API_KEY` after validation.
+
+Until one of those is live, the confirmation screen still appears and the README/config keep the inbox as `info@hajduklions.com`.
+
+### Option D — any webhook
+
+Any URL that accepts `POST` `application/json` works: Zapier Catch Hook, Make, n8n, or your own API.
+
+## Logos
+
+- `public/hajduk-lions-logo-transparent.png` — master transparent lion
+- `public/hajduk-lions-logo-navbar.png` — same lion with a crisp 3–4px white outline for the dark navbar
+
+Regenerate the navbar file after replacing the master logo:
+
+```bash
+python3 scripts/generate-navbar-logo.py
+```
+
+The top-left navbar lion sits directly on the black header. Do not put a white box behind it.
+
+## Brand notes
+
+- Palette: black `#0A0A0A` / `#111111`, crimson `#C8102E`, white `#FFFFFF`
+- Public coach name: **Coach Sedlar**
+- Legal name: **Hajduk Lions Spring AAU LLC**
