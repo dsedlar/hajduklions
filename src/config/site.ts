@@ -211,6 +211,62 @@ export const siteConfig = {
     ],
   },
 
+  sponsorships: {
+    href: "/sponsorships",
+    navLabel: "Sponsorships",
+    headline: "Partner With Hajduk Lions Spring AAU",
+    pitch:
+      "Local Lynchburg and Central Virginia businesses can put their name in front of high-visibility family foot traffic at the 32-team, 3-court Lynchburg Spring Classic (March 20–21, 2027), then carry that brand across 7 Spring 2027 tournaments — the Lynchburg Spring Classic plus 6 Big Shots events in Virginia and North Carolina — worn by our U14 and U17 travel rosters and featured on hajduklions.com and social media.",
+    tiers: [
+      {
+        name: "Banner Sponsor",
+        price: "$500",
+        details:
+          "Full-weekend gym banner at the Lynchburg Spring Classic (Mar 20–21, 2027), business logo and link on hajduklions.com, 1 social media sponsor feature.",
+      },
+      {
+        name: "Court Sponsor",
+        price: "$1,000",
+        details:
+          "Exclusive court naming and signage on 1 of 3 courts all weekend at the Lynchburg Spring Classic, logo on tournament brackets/schedules, logo and link on hajduklions.com, 3 social media features.",
+      },
+      {
+        name: "Warm-Up & Shooting Shirt Sponsor",
+        price: "$1,500",
+        details:
+          "Business logo printed on Spring 2027 U14 and U17 team warm-up/shooting shirts worn across all 7 tournaments (Lynchburg Spring Classic + 6 Big Shots VA/NC events), homepage logo placement on hajduklions.com, 4 social media features.",
+      },
+      {
+        name: "Jersey Patch Sponsor",
+        price: "$2,000",
+        details:
+          "Business logo patch on Spring 2027 U14 and U17 game jerseys worn in every game across all 7 tournaments plus game photos and recaps, homepage logo placement on hajduklions.com, 4 social media features.",
+      },
+      {
+        name: "Tournament Title Sponsor — Lynchburg Spring Classic",
+        price: "$2,500",
+        details:
+          'Headline naming rights ("Lynchburg Spring Classic presented by [Business Name]") on the event page, gym banners, brackets, check-in signage, and announcements on Mar 20–21, 2027, plus warm-up shirt logo, prominent homepage placement on hajduklions.com, and season-long social media recognition.',
+      },
+    ],
+    addOns: [
+      {
+        name: "Team Backpack / Bag Tag Sponsor",
+        price: "$750",
+        details:
+          "Custom sponsor logo on U14 and U17 team backpacks or luggage/bag tags carried into every gym all season.",
+      },
+      {
+        name: "Headband / Wristband or Water Bottle Sponsor",
+        price: "$400",
+        details:
+          "Sponsor branding on team court-side water bottles or player headbands/wristbands worn throughout Spring 2027.",
+      },
+    ],
+    disclosure:
+      "Hajduk Lions Spring AAU LLC is a for-profit Virginia LLC. Sponsorship packages are structured as business advertising and marketing sponsorships (not charitable donations). Businesses should consult their CPA regarding deductibility under IRC Section 162.",
+  },
+
   scholarship: {
     incomeRanges: [
       "Under $50,000",
@@ -249,6 +305,7 @@ export const navLinks = [
   { href: "/#schedule", label: "Schedule" },
   { href: "/#tryouts", label: "Tryouts" },
   { href: "/lynchburg-spring-classic", label: "Lynchburg Spring Classic" },
+  { href: "/sponsorships", label: "Sponsorships" },
   { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },
 ] as const;

@@ -30,7 +30,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 xl:flex" aria-label="Primary">
           {navLinks.map((link) => (
             <Link
               key={link.href}
