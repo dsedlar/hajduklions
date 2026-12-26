@@ -24,7 +24,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Tryout gym venue, address, and venue-only footnote
 - Tryout fee (`$10 per player`) and payment note
 - Practice days, times, and gym confirmation note
-- 2027 Big Shots tournament slate for U14 and U17
+- 2027 tournament schedule, including the hosted Lynchburg shootout and Big Shots slate
 - About Us staff names, roles, and bio placeholders
 - Roster fee placeholder
 - Contact email (`info@hajduklions.com` until the live inbox is ready)

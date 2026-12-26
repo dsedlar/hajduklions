@@ -129,7 +129,7 @@ export default function Home() {
           </h2>
           <p className="mt-4 max-w-2xl text-white/75">
             Spring 2027 tryout dates, the {siteConfig.tryoutFee.amount} tryout
-            fee, practices, and the 2027 Big Shots tournament slate for U14 and
+            fee, practices, and the 2027 tournament schedule for U14 and
             U17 are listed below.{" "}
             {siteConfig.tryouts.sessions
               .map((session) => `${session.group} tryouts run ${session.time}`)
@@ -253,6 +253,9 @@ export default function Home() {
                     {event.venue}
                     {event.location ? ` · ${event.location}` : ""}
                   </p>
+                  {"status" in event && event.status ? (
+                    <p className="mt-2 text-sm italic text-white/60">{event.status}</p>
+                  ) : null}
                 </li>
               ))}
             </ol>

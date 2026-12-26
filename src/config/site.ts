@@ -81,10 +81,18 @@ export const siteConfig = {
   },
 
   tournaments: {
-    heading: "2027 Big Shots Slate",
+    heading: "2027 Tournament Schedule",
     audience: "U14 & U17 Boys",
     note: "Dates are subject to final registration confirmation. Registration links and fees are not live yet.",
     events: [
+      {
+        dates: "Mar 20–21, 2027",
+        days: "Sat–Sun",
+        name: "Lynchburg Spring Tip-Off Shootout",
+        venue: "Hosted Event · Philip L. Van Every Athletic Center",
+        location: "Lynchburg, VA",
+        status: "Pending Venue Approval",
+      },
       {
         dates: "Mar 26–27, 2027",
         days: "Fri–Sat",
