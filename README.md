@@ -28,6 +28,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - 2027 tournament schedule, including the hosted Lynchburg Spring Classic and Big Shots slate
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
 - Sponsorship tiers, gear add-ons, and the advertising disclosure
+- Parent FAQ answers for tryouts, tuition, commitment, and communication
 - About Us staff names, roles, and bio placeholders
 - Contact email (`info@hajduklions.com` until the live inbox is ready)
 - Social handles

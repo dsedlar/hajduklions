@@ -36,12 +36,18 @@ export function Footer() {
           >
             {siteConfig.contactEmail}
           </a>
-          <p className="mt-2">
+          <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
             <Link
               href={siteConfig.sponsorships.href}
               className="text-paper underline-offset-4 hover:underline"
             >
               {siteConfig.sponsorships.navLabel}
+            </Link>
+            <Link
+              href={siteConfig.faq.href}
+              className="text-paper underline-offset-4 hover:underline"
+            >
+              {siteConfig.faq.navLabel}
             </Link>
           </p>
           {socials.length > 0 ? (

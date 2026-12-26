@@ -30,19 +30,19 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-4 xl:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-3 xl:flex" aria-label="Primary">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-semibold tracking-wide text-white/85 transition hover:text-paper"
+              className="whitespace-nowrap text-sm font-semibold tracking-wide text-white/85 transition hover:text-paper"
             >
               {link.label}
             </Link>
           ))}
           <Link
             href={registerUrl}
-            className="inline-flex items-center rounded-sm bg-crimson px-4 py-2.5 text-sm font-bold tracking-wide text-paper transition hover:bg-[#a50d26]"
+            className="inline-flex items-center whitespace-nowrap rounded-sm bg-crimson px-4 py-2.5 text-sm font-bold tracking-wide text-paper transition hover:bg-[#a50d26]"
           >
             Register for Tryouts
           </Link>

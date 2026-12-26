@@ -211,6 +211,82 @@ export const siteConfig = {
     ],
   },
 
+  faq: {
+    href: "/faq",
+    navLabel: "FAQ",
+    headline: "PARENT FAQ",
+    intro:
+      "Review these common questions before tryouts. If you have anything else, email Coach Sedlar and staff and we will help.",
+    tuition: {
+      heading: "What's Included in the $800 Season Tuition?",
+      included: [
+        "Program registration",
+        "Experienced coaching staff",
+        "Twice-weekly practice gym time (Mon & Wed 7:00–8:30 PM)",
+        "Tournament entry fees (6 Big Shots Spring/Summer events plus the Lynchburg Spring Classic)",
+        "Club insurance",
+        "One game jersey",
+      ],
+      separate: [
+        "Individual AAU player membership card (~$22 directly through AAU)",
+        "Any additional uniform pieces or optional gear beyond the included jersey",
+        "Personal travel expenses (transportation, hotels, meals, and tournament spectator gate fees)",
+      ],
+    },
+    items: [
+      {
+        question: "What does the $10 tryout fee cover?",
+        answer:
+          "The $10 tryout fee covers player evaluation at both the Primary Tryout (Sunday, February 28, 2027) and the Makeup Tryout (Sunday, March 7, 2027) at Philip L. Van Every Athletic Center, plus gym logistics and staff evaluation. Hajduk Lions is an independent youth basketball club; the athletic center is listed as a gym venue only.",
+      },
+      {
+        question: "What should my player expect and bring to tryouts?",
+        answer:
+          "Arrive 15 minutes early for check-in. Bring basketball shoes, athletic shorts and a t-shirt, a labeled water bottle, and a basketball if you have one. Players are evaluated on effort, fundamentals, basketball IQ, coachability, and team play.",
+      },
+      {
+        question: "When and how are roster offers sent after tryouts?",
+        answer:
+          "Roster offers go out by email within 48 hours of tryouts. Families have 48 hours to confirm their roster spot and complete next steps so we can finalize team rosters and uniform orders promptly.",
+      },
+      {
+        question: "How do the U14 and U17 age/grade divisions work?",
+        answer:
+          "Spring 2027 features two boys travel teams: U14 (middle school / 8th grade and under) and U17 (high school / 11th grade and under), following standard AAU/Big Shots age and grade eligibility rules.",
+      },
+      {
+        question: "What is the practice and tournament commitment?",
+        answer:
+          "Both teams practice together Mondays and Wednesdays from 7:00–8:30 PM in Lynchburg, with weekend tournament play across our 6 Big Shots events in Virginia and North Carolina plus the March 20–21 Lynchburg Spring Classic. Multi-sport athletes are welcome — just communicate conflicts with your coach early.",
+      },
+      {
+        question: "What is your playing time philosophy?",
+        answer:
+          "Hajduk Lions is a competitive travel program focused on both player development and competing at a high level. Playing time is earned through practice attendance, effort, attitude, defense, and game-situation fit. Every player is coached and developed, though game minutes are not guaranteed to be equal.",
+      },
+      {
+        question: "How do coaches and parents communicate?",
+        answer:
+          "Team schedules, gym updates, and tournament brackets go out through our team communication channel and email. We follow a respectful 24-hour rule after games before discussing playing time or game decisions, and we encourage players to communicate directly with coaches first.",
+      },
+      {
+        question: "What is the cancellation and refund policy?",
+        answer:
+          "The $10 tryout fee is non-refundable. Once a roster spot is accepted and season tuition is paid, refunds are generally not available after tournament entries and uniforms are committed. Documented season-ending medical injuries are reviewed case by case.",
+      },
+      {
+        question: "What is the weather policy for practices and tournaments?",
+        answer:
+          "Practice cancellations due to severe weather or gym closures are sent out by 4:00 PM on practice days. Weekend tournaments follow the host event's official weather schedule.",
+      },
+      {
+        question: "Are scholarships or financial assistance available?",
+        answer:
+          "Yes — scholarships are available; ask us. After a player is offered a roster spot, families can reach out privately to our staff and we will share a confidential, simple post-roster scholarship request form. No tax returns or Social Security numbers are required.",
+      },
+    ],
+  },
+
   sponsorships: {
     href: "/sponsorships",
     navLabel: "Sponsorships",
@@ -306,6 +382,7 @@ export const navLinks = [
   { href: "/#tryouts", label: "Tryouts" },
   { href: "/lynchburg-spring-classic", label: "Lynchburg Spring Classic" },
   { href: "/sponsorships", label: "Sponsorships" },
+  { href: "/faq", label: "FAQ" },
   { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },
 ] as const;
