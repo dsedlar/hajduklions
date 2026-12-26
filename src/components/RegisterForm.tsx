@@ -102,8 +102,14 @@ export function RegisterForm() {
         <ol className="mt-6 list-decimal space-y-2 pl-5 text-white/80">
           <li>Watch {form.parentEmail || "your email"} for next steps from {siteConfig.staffLabel}.</li>
           <li>
-            U14 target: {siteConfig.tryouts.u14.date} {siteConfig.tryouts.u14.time}.
-            U17 target: {siteConfig.tryouts.u17.date} {siteConfig.tryouts.u17.time}.
+            {siteConfig.tryouts.primary.label}: {siteConfig.tryouts.primary.date}.{" "}
+            {siteConfig.tryouts.makeup.label} ({siteConfig.tryouts.makeup.audience}):{" "}
+            {siteConfig.tryouts.makeup.date}.{" "}
+            {siteConfig.tryouts.sessions
+              .map((session) => `${session.group} ${session.time}`)
+              .join("; ")}
+            . Tryout fee: {siteConfig.tryoutFee.amount}. {siteConfig.tryoutFee.note}{" "}
+            Location: {siteConfig.gym.name}, {siteConfig.gym.address}.
           </li>
           <li>
             Questions? Email{" "}

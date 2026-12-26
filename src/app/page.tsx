@@ -128,8 +128,13 @@ export default function Home() {
             SCHEDULE & TRYOUTS
           </h2>
           <p className="mt-4 max-w-2xl text-white/75">
-            Target tryout dates are listed below. Gym details and clock times
-            will be confirmed with {siteConfig.coachName} after you register.
+            Spring 2027 tryout dates, the {siteConfig.tryoutFee.amount} tryout
+            fee, practices, and the 2027 Big Shots tournament slate for U14 and
+            U17 are listed below.{" "}
+            {siteConfig.tryouts.sessions
+              .map((session) => `${session.group} tryouts run ${session.time}`)
+              .join(" and ")}
+            .
           </p>
 
           <div id="tryouts" className="mt-10 grid scroll-mt-28 gap-6 lg:grid-cols-3">
@@ -138,15 +143,18 @@ export default function Home() {
                 TRYOUTS
               </p>
               <h3 className="font-display mt-2 text-2xl tracking-wide">
-                {siteConfig.tryouts.u14.team}
+                {siteConfig.tryouts.primary.label}
               </h3>
               <p className="mt-3 text-lg font-semibold text-paper">
-                {siteConfig.tryouts.u14.label}: {siteConfig.tryouts.u14.date}{" "}
-                {siteConfig.tryouts.u14.time}
+                {siteConfig.tryouts.primary.date}
               </p>
-              <p className="mt-3 text-sm text-white/70">
-                {siteConfig.tryouts.u14.note}
-              </p>
+              <ul className="mt-3 space-y-1 text-sm text-white/80">
+                {siteConfig.tryouts.sessions.map((session) => (
+                  <li key={`primary-${session.group}`}>
+                    {session.group}: {session.time}
+                  </li>
+                ))}
+              </ul>
             </article>
 
             <article className="rounded-sm border border-crimson/40 bg-panel p-6">
@@ -154,48 +162,92 @@ export default function Home() {
                 TRYOUTS
               </p>
               <h3 className="font-display mt-2 text-2xl tracking-wide">
-                {siteConfig.tryouts.u17.team}
+                {siteConfig.tryouts.makeup.label}
               </h3>
+              <p className="mt-3 text-sm text-white/75">
+                {siteConfig.tryouts.makeup.audience}
+              </p>
               <p className="mt-3 text-lg font-semibold text-paper">
-                {siteConfig.tryouts.u17.label}: {siteConfig.tryouts.u17.date}{" "}
-                {siteConfig.tryouts.u17.time}
+                {siteConfig.tryouts.makeup.date}
               </p>
-              <p className="mt-3 text-sm text-white/70">
-                {siteConfig.tryouts.u17.note}
-              </p>
+              <ul className="mt-3 space-y-1 text-sm text-white/80">
+                {siteConfig.tryouts.sessions.map((session) => (
+                  <li key={`makeup-${session.group}`}>
+                    {session.group}: {session.time}
+                  </li>
+                ))}
+              </ul>
             </article>
 
             <article className="rounded-sm border border-white/10 bg-panel p-6">
               <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                LOCATION & FEE
+                TRYOUT FEE
               </p>
               <h3 className="font-display mt-2 text-2xl tracking-wide">
-                Lynchburg Floor
+                {siteConfig.tryoutFee.amount}
               </h3>
-              <p className="mt-3 text-white/80">{siteConfig.gymLocation}</p>
-              <p className="mt-3 text-sm text-white/70">{siteConfig.fee}</p>
+              <p className="mt-3 text-white/80">{siteConfig.tryoutFee.note}</p>
             </article>
           </div>
 
-          <div className="mt-6 grid gap-6 md:grid-cols-2">
-            <article className="rounded-sm border border-white/10 bg-panel p-6">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                PRACTICES
-              </p>
-              <h3 className="font-display mt-2 text-2xl tracking-wide">
-                {siteConfig.practices.window}
-              </h3>
-              <p className="mt-3 text-white/75">{siteConfig.practices.detail}</p>
-            </article>
-            <article className="rounded-sm border border-white/10 bg-panel p-6">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                TOURNAMENTS
-              </p>
-              <h3 className="font-display mt-2 text-2xl tracking-wide">
-                Regional Spring Weekends
-              </h3>
-              <p className="mt-3 text-white/75">{siteConfig.tournaments.detail}</p>
-            </article>
+          <article className="mt-6 rounded-sm border border-white/10 bg-panel p-6">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              TRYOUT LOCATION
+            </p>
+            <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
+              {siteConfig.gym.name}
+            </h3>
+            <p className="mt-3 text-white/80">{siteConfig.gym.address}</p>
+            <p className="mt-4 text-sm text-white/60">{siteConfig.gym.footnote}</p>
+          </article>
+
+          <article className="mt-6 rounded-sm border border-white/10 bg-panel p-6">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              PRACTICES
+            </p>
+            <h3 className="font-display mt-2 text-2xl tracking-wide">
+              {siteConfig.practices.window}
+            </h3>
+            <p className="mt-3 text-white/75">{siteConfig.practices.detail}</p>
+          </article>
+
+          <div id="tournaments" className="mt-10 scroll-mt-28">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              TOURNAMENTS
+            </p>
+            <h3 className="font-display mt-2 text-3xl tracking-wide text-paper sm:text-4xl">
+              {siteConfig.tournaments.heading}
+            </h3>
+            <p className="mt-2 text-sm font-semibold tracking-wide text-white/80">
+              {siteConfig.tournaments.audience}
+            </p>
+            <p className="mt-3 max-w-2xl text-sm text-white/70">
+              {siteConfig.tournaments.note}
+            </p>
+
+            <ol className="mt-6 grid gap-4 md:grid-cols-2">
+              {siteConfig.tournaments.events.map((event, index) => (
+                <li
+                  key={`${event.dates}-${event.name}`}
+                  className="rounded-sm border border-white/10 bg-panel p-5 sm:p-6"
+                >
+                  <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                    WEEKEND {index + 1}
+                    {event.days ? ` • ${event.days.toUpperCase()}` : ""}
+                  </p>
+                  <p className="mt-2 text-lg font-semibold text-paper">
+                    {event.dates}
+                  </p>
+                  <h4 className="font-display mt-2 text-2xl tracking-wide text-paper">
+                    {event.name}
+                  </h4>
+                  <p className="mt-3 text-sm text-white/75">
+                    {event.venue}
+                    {event.location ? ` · ${event.location}` : ""}
+                  </p>
+                </li>
+              ))}
+            </ol>
           </div>
 
           <div className="mt-10">
@@ -205,6 +257,47 @@ export default function Home() {
             >
               Register for Tryouts
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="scroll-mt-28 border-b border-white/10 bg-panel">
+        <div className="mx-auto w-full max-w-6xl px-4 py-16 sm:px-6">
+          <p className="text-sm font-bold tracking-[0.18em] text-crimson">
+            ABOUT US
+          </p>
+          <h2 className="font-display mt-2 text-4xl tracking-wide text-paper sm:text-5xl">
+            PROGRAM LEADERSHIP
+          </h2>
+          <p className="mt-4 max-w-2xl text-white/75">{siteConfig.about.intro}</p>
+
+          <article className="mt-10 rounded-sm border border-crimson/40 bg-ink p-6 sm:p-8">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              {siteConfig.about.director.role.toUpperCase()}
+            </p>
+            <h3 className="font-display mt-2 text-3xl tracking-wide text-paper">
+              {siteConfig.about.director.name}
+            </h3>
+            <p className="mt-4 max-w-3xl text-white/75">
+              {siteConfig.about.director.bio}
+            </p>
+          </article>
+
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {siteConfig.about.coaches.map((coach, index) => (
+              <article
+                key={`${coach.name}-${coach.role}-${index}`}
+                className="rounded-sm border border-white/10 bg-ink p-6"
+              >
+                <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                  {coach.role.toUpperCase()}
+                </p>
+                <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
+                  {coach.name}
+                </h3>
+                <p className="mt-3 text-sm text-white/75">{coach.bio}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>

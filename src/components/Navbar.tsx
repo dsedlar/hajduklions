@@ -30,7 +30,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -50,7 +50,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-white/15 text-paper lg:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-white/15 text-paper xl:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -74,7 +74,7 @@ export function Navbar() {
       {open ? (
         <div
           id="mobile-menu"
-          className="border-t border-white/10 bg-panel px-4 py-4 lg:hidden"
+          className="border-t border-white/10 bg-panel px-4 py-4 xl:hidden"
         >
           <div className="mb-4 flex items-center gap-2.5">
             <Image

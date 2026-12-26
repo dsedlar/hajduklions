@@ -19,11 +19,20 @@ export const siteConfig = {
   /** Placeholder inbox — replace with the live Hajduk Lions address. */
   contactEmail: "info@hajduklions.com",
 
-  /** Placeholder gym — replace when the Spring 2027 floor is confirmed. */
-  gymLocation: "Lynchburg, VA — gym details sent after registration",
+  gym: {
+    name: "Philip L. Van Every Athletic Center",
+    address: "400 VES Road, Lynchburg, VA 24503",
+    footnote:
+      "Hajduk Lions is an independent youth basketball club; Philip L. Van Every Athletic Center is listed as a gym venue only.",
+  },
 
-  /** Placeholder fee — replace with the published Spring 2027 amount. */
+  /** Placeholder roster fee — replace with the published Spring 2027 amount. */
   fee: "Spring 2027 roster fee announced with tryout confirmation",
+
+  tryoutFee: {
+    amount: "$10 per player",
+    note: "Payable at check-in or via payment link once confirmed.",
+  },
 
   social: {
     instagram: "",
@@ -48,19 +57,18 @@ export const siteConfig = {
   rosterSize: "10–12 players per roster",
 
   tryouts: {
-    u14: {
-      team: "U14 Boys",
-      label: "U14 Target",
-      date: "Sunday, March 7, 2027",
-      time: "TBD",
-      note: "Clock time, gym, and check-in window will be confirmed after registration.",
+    sessions: [
+      { group: "U14", time: "2:00 – 3:30 PM" },
+      { group: "U17", time: "4:00 – 5:30 PM" },
+    ],
+    primary: {
+      label: "Primary Tryouts (U14 & U17)",
+      date: "Sunday, February 28, 2027",
     },
-    u17: {
-      team: "U17 Boys",
-      label: "U17 Target",
-      date: "Sunday, March 14, 2027",
-      time: "TBD",
-      note: "Clock time, gym, and check-in window will be confirmed after registration.",
+    makeup: {
+      label: "Makeup Tryouts",
+      audience: "VHSL playoff players & conflicts",
+      date: "Sunday, March 7, 2027",
     },
   },
 
@@ -71,9 +79,86 @@ export const siteConfig = {
   },
 
   tournaments: {
-    window: "Spring 2027",
-    detail:
-      "4–5 competitive weekends of regional tournaments and shootouts. Travel is primarily day-trip and regional.",
+    heading: "2027 Big Shots Slate",
+    audience: "U14 & U17 Boys",
+    note: "Dates are subject to final registration confirmation. Registration links and fees are not live yet.",
+    events: [
+      {
+        dates: "Mar 26–27, 2027",
+        days: "Fri–Sat",
+        name: "Big Shots Richmond Showtime",
+        venue: "Henrico Sports & Event Center",
+        location: "Richmond, VA",
+      },
+      {
+        dates: "Apr 10–11, 2027",
+        days: "",
+        name: "Big Shots Carolina Rise Tip-Off",
+        venue: "Rise Indoor Sports",
+        location: "Bermuda Run, NC (Winston-Salem area)",
+      },
+      {
+        dates: "Apr 24–25, 2027",
+        days: "",
+        name: "Big Shots Richmond Jam",
+        venue: "Henrico Sports & Event Center",
+        location: "Richmond, VA",
+      },
+      {
+        dates: "May 1–2, 2027",
+        days: "",
+        name: "Big Shots Richmond Rumble",
+        venue: "Henrico Sports & Event Center",
+        location: "Richmond, VA",
+      },
+      {
+        dates: "May 15–16, 2027",
+        days: "",
+        name: "Big Shots Spring Live / Open (NCAA Live Period)",
+        venue: "Henrico, VA or Bermuda Run, NC",
+        location: "",
+      },
+      {
+        dates: "Jul 10–11, 2027",
+        days: "",
+        name: "Big Shots Virginia Summer Open (Summer / Live Period Showcase)",
+        venue: "Pulaski, VA",
+        location: "",
+      },
+    ],
+  },
+
+  about: {
+    heading: "About Us",
+    intro:
+      "Hajduk Lions Spring AAU is a family-owned boys travel basketball program in Lynchburg, VA, focused on U14 and U17 player development and regional competition.",
+    director: {
+      name: "Darko Sedlar",
+      role: "Program Director",
+      bio: "[Director bio placeholder — update in src/config/site.ts]",
+    },
+    coaches: [
+      {
+        name: "Dexter Harris",
+        role: "Coach",
+        bio: "[Coach bio placeholder — update in src/config/site.ts]",
+      },
+      {
+        name: "Jaelin Llewellyn",
+        role: "Coach",
+        bio: "[Coach bio placeholder — update in src/config/site.ts]",
+      },
+      {
+        name: "Coach TBD",
+        role: "Assistant Coach",
+        bio: "[Assistant coach slot #3 placeholder — update in src/config/site.ts]",
+      },
+      {
+        name: "Coach TBD",
+        role: "Assistant Coach",
+        bio: "[Assistant coach slot #4 placeholder — update in src/config/site.ts]",
+      },
+    ],
   },
 
   graduationYears: [2028, 2029, 2030, 2031, 2032] as const,
@@ -97,6 +182,7 @@ export const navLinks = [
   { href: "/#teams", label: "Teams" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/#tryouts", label: "Tryouts" },
+  { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },
 ] as const;
 

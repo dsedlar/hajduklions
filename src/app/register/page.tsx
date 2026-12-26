@@ -21,13 +21,67 @@ export default function RegisterPage() {
           </h1>
           <p className="mt-4 text-white/75">
             Register a U14 or U17 player for Hajduk Lions Spring AAU.{" "}
-            {siteConfig.coachName} and staff will follow up with gym details,
-            check-in, and next steps.
+            {siteConfig.coachName} and staff will follow up with check-in
+            details and next steps.
           </p>
-          <p className="mt-3 text-sm text-white/60">
-            U14 target: {siteConfig.tryouts.u14.date} {siteConfig.tryouts.u14.time}.
-            U17 target: {siteConfig.tryouts.u17.date} {siteConfig.tryouts.u17.time}.
-          </p>
+
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            <article className="rounded-sm border border-crimson/40 bg-panel p-5">
+              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                {siteConfig.tryouts.primary.label.toUpperCase()}
+              </p>
+              <p className="mt-2 text-lg font-semibold text-paper">
+                {siteConfig.tryouts.primary.date}
+              </p>
+              <ul className="mt-2 space-y-1 text-sm text-white/80">
+                {siteConfig.tryouts.sessions.map((session) => (
+                  <li key={`register-primary-${session.group}`}>
+                    {session.group}: {session.time}
+                  </li>
+                ))}
+              </ul>
+            </article>
+            <article className="rounded-sm border border-crimson/40 bg-panel p-5">
+              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                {siteConfig.tryouts.makeup.label.toUpperCase()}
+              </p>
+              <p className="mt-2 text-sm text-white/75">
+                {siteConfig.tryouts.makeup.audience}
+              </p>
+              <p className="mt-2 text-lg font-semibold text-paper">
+                {siteConfig.tryouts.makeup.date}
+              </p>
+              <ul className="mt-2 space-y-1 text-sm text-white/80">
+                {siteConfig.tryouts.sessions.map((session) => (
+                  <li key={`register-makeup-${session.group}`}>
+                    {session.group}: {session.time}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          </div>
+
+          <article className="mt-4 rounded-sm border border-white/10 bg-panel p-5">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              TRYOUT FEE
+            </p>
+            <p className="mt-2 text-lg font-semibold text-paper">
+              {siteConfig.tryoutFee.amount}
+            </p>
+            <p className="mt-2 text-sm text-white/70">{siteConfig.tryoutFee.note}</p>
+          </article>
+
+          <article className="mt-4 rounded-sm border border-white/10 bg-panel p-5">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              LOCATION
+            </p>
+            <p className="mt-2 text-lg font-semibold text-paper">
+              {siteConfig.gym.name}
+            </p>
+            <p className="mt-2 text-sm text-white/80">{siteConfig.gym.address}</p>
+            <p className="mt-3 text-sm text-white/60">{siteConfig.gym.footnote}</p>
+          </article>
+
           <div className="mt-8">
             <RegisterForm />
           </div>
