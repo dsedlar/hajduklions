@@ -168,13 +168,6 @@ export const siteConfig = {
         href: "/lynchburg-spring-classic",
       },
       {
-        dates: "Mar 26–27, 2027",
-        days: "Fri–Sat",
-        name: "Big Shots Richmond Showtime",
-        venue: "Henrico Sports & Event Center",
-        location: "Richmond, VA",
-      },
-      {
         dates: "Apr 10–11, 2027",
         days: "",
         name: "Big Shots Carolina Rise Tip-Off",
@@ -262,7 +255,7 @@ export const siteConfig = {
         "Program registration",
         "Experienced coaching staff",
         "Twice-weekly practice gym time (Mon & Wed 7:00–8:30 PM)",
-        "Tournament entry fees (6 Big Shots Spring/Summer events plus the Lynchburg Spring Classic)",
+        "Tournament entry fees (5 Big Shots Spring/Summer events plus the Lynchburg Spring Classic)",
         "Club insurance",
         "One game jersey",
       ],
@@ -296,7 +289,7 @@ export const siteConfig = {
       {
         question: "What is the practice and tournament commitment?",
         answer:
-          "Both teams practice together Mondays and Wednesdays from 7:00–8:30 PM in Lynchburg, with weekend tournament play across our Tentative Tournament Schedule: 6 Big Shots events in Virginia and North Carolina plus the March 20–21 Lynchburg Spring Classic. Tournament dates and events are tentative and subject to change. Multi-sport athletes are welcome — just communicate conflicts with your coach early.",
+          "Both teams practice together Mondays and Wednesdays from 7:00–8:30 PM in Lynchburg, with weekend tournament play across our Tentative Tournament Schedule: 5 Big Shots events in Virginia and North Carolina plus the March 20–21 Lynchburg Spring Classic. Tournament dates and events are tentative and subject to change. Multi-sport athletes are welcome — just communicate conflicts with your coach early.",
       },
       {
         question: "What is your playing time philosophy?",
@@ -331,7 +324,7 @@ export const siteConfig = {
     navLabel: "Sponsorships",
     headline: "Partner With Hajduk Lions Spring AAU",
     pitch:
-      "Local Lynchburg and Central Virginia businesses can put their name in front of high-visibility family foot traffic at the 32-team, 3-court Lynchburg Spring Classic (March 20–21, 2027), then carry that brand across 7 Spring 2027 tournaments — the Lynchburg Spring Classic plus 6 Big Shots events in Virginia and North Carolina — worn by our U14 and U17 travel rosters and featured on hajduklions.com and social media.",
+      "Local Lynchburg and Central Virginia businesses can put their name in front of high-visibility family foot traffic at the 32-team, 3-court Lynchburg Spring Classic (March 20–21, 2027), then carry that brand across 6 Spring 2027 tournaments — the Lynchburg Spring Classic plus 5 Big Shots events in Virginia and North Carolina — worn by our U14 and U17 travel rosters and featured on hajduklions.com and social media.",
     tiers: [
       {
         name: "Banner Sponsor",
@@ -349,13 +342,13 @@ export const siteConfig = {
         name: "Warm-Up & Shooting Shirt Sponsor",
         price: "$1,500",
         details:
-          "Business logo printed on Spring 2027 U14 and U17 team warm-up/shooting shirts worn across all 7 tournaments (Lynchburg Spring Classic + 6 Big Shots VA/NC events), homepage logo placement on hajduklions.com, 4 social media features.",
+          "Business logo printed on Spring 2027 U14 and U17 team warm-up/shooting shirts worn across all 6 tournaments (Lynchburg Spring Classic + 5 Big Shots VA/NC events), homepage logo placement on hajduklions.com, 4 social media features.",
       },
       {
         name: "Jersey Patch Sponsor",
         price: "$2,000",
         details:
-          "Business logo patch on Spring 2027 U14 and U17 game jerseys worn in every game across all 7 tournaments plus game photos and recaps, homepage logo placement on hajduklions.com, 4 social media features.",
+          "Business logo patch on Spring 2027 U14 and U17 game jerseys worn in every game across all 6 tournaments plus game photos and recaps, homepage logo placement on hajduklions.com, 4 social media features.",
       },
       {
         name: "Tournament Title Sponsor — Lynchburg Spring Classic",
