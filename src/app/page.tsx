@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CoachingStaff } from "@/components/CoachingStaff";
 import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
 import { SiteShell } from "@/components/SiteShell";
 import { registrationHref, siteConfig } from "@/config/site";
@@ -311,46 +312,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="about" className="scroll-mt-28 border-b border-white/10 bg-panel">
-        <div className="mx-auto w-full max-w-6xl px-4 py-16 sm:px-6">
-          <p className="text-sm font-bold tracking-[0.18em] text-crimson">
-            ABOUT US
-          </p>
-          <h2 className="font-display mt-2 text-4xl tracking-wide text-paper sm:text-5xl">
-            PROGRAM LEADERSHIP
-          </h2>
-          <p className="mt-4 max-w-2xl text-white/75">{siteConfig.about.intro}</p>
-
-          <article className="mt-10 rounded-sm border border-crimson/40 bg-ink p-6 sm:p-8">
-            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-              {siteConfig.about.director.role.toUpperCase()}
-            </p>
-            <h3 className="font-display mt-2 text-3xl tracking-wide text-paper">
-              {siteConfig.about.director.name}
-            </h3>
-            <p className="mt-4 max-w-3xl text-white/75">
-              {siteConfig.about.director.bio}
-            </p>
-          </article>
-
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            {siteConfig.about.coaches.map((coach, index) => (
-              <article
-                key={`${coach.name}-${coach.role}-${index}`}
-                className="rounded-sm border border-white/10 bg-ink p-6"
-              >
-                <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                  {coach.role.toUpperCase()}
-                </p>
-                <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
-                  {coach.name}
-                </h3>
-                <p className="mt-3 text-sm text-white/75">{coach.bio}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+      <CoachingStaff />
 
       <section id="contact" className="scroll-mt-28 bg-panel">
         <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-16 sm:px-6 lg:grid-cols-2">
