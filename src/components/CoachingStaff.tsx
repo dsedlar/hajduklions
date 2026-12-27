@@ -15,20 +15,10 @@ export function CoachingStaff() {
         </h2>
         <p className="mt-4 max-w-2xl text-white/75">{about.intro}</p>
 
-        <div className="mt-10">
-          <CoachBioCard
-            name={about.director.name}
-            role={about.director.role}
-            summary={about.director.summary}
-            bio={about.director.bio}
-            featured
-          />
-        </div>
-
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
-          {about.coaches.map((coach, index) => (
+        <div className="mt-10 grid gap-4 md:grid-cols-2">
+          {about.staff.map((coach) => (
             <CoachBioCard
-              key={`${coach.name}-${coach.role}-${index}`}
+              key={`${coach.name}-${coach.role}`}
               name={coach.name}
               role={coach.role}
               summary={"summary" in coach ? coach.summary : undefined}
