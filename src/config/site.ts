@@ -212,8 +212,24 @@ export const siteConfig = {
     director: {
       name: "Darko Sedlar",
       role: "Program Director",
-      /** Replace with the published director bio before launch. */
-      bio: "Bio coming soon.",
+      summary:
+        "Coach Sedlar brings nearly two decades of coaching mastery to Virginia Episcopal School, where he is Head Coach of the Varsity Boys Basketball program. He previously led VES Girls’ Varsity to the school’s first-ever state championship and was named VISAA Division III Coach of the Year. His path came full circle from Croatia to the U.S., and he later launched the Hajduk Basketball Academy, focusing on youth skill development.",
+      bio: [
+        "Head Coach, Varsity Boys Basketball · Virginia Episcopal School",
+        "Coach Sedlar brings nearly two decades of coaching mastery and resolute commitment to Virginia Episcopal School. As he begins his thirteenth year at VES and his eighth as the Head Coach of the Varsity Boys Basketball program, guiding the full spectrum of the boys’ teams with vision, consistency, and high standards.",
+        "In the 2024–25 season, Sedlar’s squad again demonstrated growth, discipline, and competitiveness. Building on lessons from prior years, his team posted an improved record, challenged deeper into postseason play, and saw multiple players earn All-Conference, All-State, and college offers. Sedlar’s focus on culture, player development, and toughness paid dividends in key late-season wins and a strong bracket showing.",
+        "During the 2023–24 season, under his leadership, the Bishops navigated a rigorous schedule, leaned on underclassmen, and continued to refine identity and execution. The team’s performance reflected disciplined defense, unselfish play, and a stretch of midseason consistency that positioned them well going into the conference tournament. The season was notable for player breakouts, tighter margins in close games, and sustained improvement in team cohesion.",
+        "In 2022–23, Coach Sedlar guided what was arguably the youngest roster in school history—carrying only one senior (Efe Sekeroglu ’23)—through adversity in injuries and illness. Despite those challenges, the team finished 9–25 overall, placed sixth in the BRAC, and earned a 12th state ranking in VISAA Division II. Sekeroglu secured a full athletic scholarship to Oklahoma Baptist University (a top–25 D2 school), and Gordon Wyatt ’24 emerged under Sedlar’s mentorship as Virginia’s leading three-point shooter—a program mark that VES maintained for a fifth straight year.",
+        "In 2021–22, VES embraced one of the toughest schedules in its history (facing Combine, Oak Hill, Winston-Salem Christian, Moravian Prep, among others), and competed in elite tournaments such as the John Wall Invitational, Chance Herman, and Kiski. The team finished 16–18 overall, 4th in BRAC, and 5th in the state (VISAA D2). That season saw Walker Andrews ’22 set the all-time scoring record (1,191 points) and Piercen Young ’22 set the school assist record (281). The team narrowly missed the postseason Final Four, but multiple players (Andrews, Young, Brody) went on to continue playing at the collegiate level.",
+        "In the 2020–21 pandemic-shortened season, Sedlar’s squad compiled a 5–4 record across nine games, while breaking multiple scoring records. They posted 112 points vs. Hargrave, 132 vs. Woodberry Forest, and 118 vs. Kiski, averaging 98.6 points per game—the highest PPG average nationally that year. With no seniors, the team still produced Division I prospects in Justyn Fernandez (30+ offers) and Walker Andrews (2 offers).",
+        "In 2019–20, despite battling injuries, the Bishops surged into the top 10 in VISAA Division II. They fell in the quarters to Steward, but Robby Matos ’23 became the first freshman in BRAC history to earn all-conference honors, and Ismael Plet ’20 was named all-conference and all-state. Following graduation, Plet (Oral Roberts), Klemen Vuga (Monmouth), and Timur Piskner (Hobart) continued their collegiate careers.",
+        "When Sedlar first became Head Coach for VES Boys in 2018–19, the team won 21 games—tied for the highest total in school history—finished runner-up in the VIC, and extended the school’s streak to a ninth consecutive Final Four in VISAA Division II. Bryce Waterman ’19 was named VIC Player of the Year and first-team all-state. Teammates Ismael Plet and Michael Caprise also earned honors and went on to play college basketball.",
+        "Before leading the boys’ program, Sedlar coached the Girls’ Varsity for three seasons. In his first year, he led them to the school’s first-ever state championship, and his teams remained in the top eight statewide in subsequent years. He was honored as VISAA Division III Coach of the Year and News & Advance Coach of the Year (2014). During that tenure, Bre Jefferson became VES’s first female Division I commit (South Carolina Upstate).",
+        "Prior to VES, Sedlar built a foundation in Albany, NY: as Program Director of the Colonie Youth Development Program, Head JV Coach, Assistant Varsity Coach, and founder of a 7-team AAU program (mentoring over 120 athletes). More recently, he launched the Hajduk Basketball Academy, focusing on youth skill development.",
+        "Sedlar’s own path came full circle from Croatia to the U.S. Arriving as an exchange student in 2000, he played at Columbia High School (Albany), leading in scoring, three-point percentage, and efficiency, earning All-Area First Team honors. He then played at LeMoyne College. From Croatia, he also competed on the U-16 national stage. His older brother currently leads a professional club in Zagreb.",
+        "Beyond coaching, Sedlar contributes to VES as Director of Academic Technology and Chair of the Computer Science Department.",
+        "Coach Sedlar’s story is one of resilience, vision, and continuous refinement. He builds not just teams, but culture—preparing young men to compete at the highest level, thrive academically, and carry the values of integrity, grit, service, and excellence into every arena.",
+      ],
     },
     coaches: [
       {
@@ -224,9 +240,16 @@ export const siteConfig = {
       },
       {
         name: "Jaelin Llewellyn",
-        role: "Coach",
-        /** Replace with the published coach bio before launch. */
-        bio: "Bio coming soon.",
+        role: "Assistant Coach",
+        summary:
+          "Jaelin Llewellyn, a 2018 graduate of Virginia Episcopal School, returns to his alma mater as Assistant Coach while also teaching History. At Princeton University he scored more than 1,000 points and earned First Team All-Ivy League honors, then competed at the University of Michigan in the Big Ten. Following his collegiate career, he played professionally in Europe.",
+        bio: [
+          "Assistant Coach, Varsity Boys Basketball · Virginia Episcopal School",
+          "Jaelin Llewellyn, a 2018 graduate of Virginia Episcopal School, returns to his alma mater to begin his first season on the Bishops’ coaching staff while also teaching History. A former standout player under Coach Sedlar, Jaelin made an immediate impact during his two years at VES—breaking the school scoring record, leading the team to back-to-back State Final Four appearances, and earning Blue Ridge Athletic Conference Player of the Year honors. He was selected First Team All-State in both seasons and finished his senior year ranked among the top 50 players in the country.",
+          "Following his decorated high school career, Jaelin continued his basketball journey at Princeton University, where he became one of the most dynamic guards in the Ivy League. He was the first Princeton freshman since 2007 to lead the team in assists and went on to record back-to-back 400+ point seasons. During his senior campaign, he averaged 15.7 points, 4.1 rebounds, and 2.5 assists per game while earning First Team All-Ivy League honors. Over his Princeton career, he scored more than 1,000 points and solidified his reputation as a cerebral, high-efficiency playmaker.",
+          "After graduating from Princeton, Jaelin transferred to the University of Michigan, where he competed in the Big Ten and brought veteran leadership to one of the most competitive programs in college basketball. His time in Ann Arbor was impacted by injury, but his professionalism and work ethic earned respect from coaches and teammates alike.",
+          "Following his collegiate career, Jaelin played professionally in Europe before injuries ultimately shortened his time on the court. Now back at VES, he brings his experience from both the Ivy League and the Big Ten—as well as his perspective from professional basketball overseas—to the Bishops’ program. His journey from standout student-athlete to college and professional player reflects the values of integrity, grit, service, and excellence that define VES Basketball. Jaelin’s return to the classroom and the sidelines marks a full-circle moment for one of the most accomplished players in school history.",
+        ],
       },
       {
         name: "Coach TBD",
