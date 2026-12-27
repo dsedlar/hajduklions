@@ -10,7 +10,7 @@
 export const siteConfig = {
   name: "Hajduk Lions Spring AAU",
   shortName: "HAJDUK LIONS",
-  legalName: "Hajduk Lions Spring AAU LLC",
+  legalName: "Hajduk Lions LLC",
   tagline: "Boys U14 & U17 Travel Basketball • Lynchburg, VA",
   location: "Lynchburg, VA",
   coachName: "Coach Sedlar",
@@ -379,7 +379,7 @@ export const siteConfig = {
       },
     ],
     disclosure:
-      "Hajduk Lions Spring AAU LLC is a for-profit Virginia LLC. Sponsorship packages are structured as business advertising and marketing sponsorships (not charitable donations). Businesses should consult their CPA regarding deductibility under IRC Section 162.",
+      "Hajduk Lions LLC is a for-profit Virginia LLC. Sponsorship packages are structured as business advertising and marketing sponsorships (not charitable donations). Businesses should consult their CPA regarding deductibility under IRC Section 162.",
   },
 
   scholarship: {

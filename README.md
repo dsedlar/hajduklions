@@ -106,4 +106,4 @@ The top-left navbar lion sits directly on the black header. Do not put a white b
 
 - Palette: black `#0A0A0A` / `#111111`, crimson `#C8102E`, white `#FFFFFF`
 - Public coach name: **Coach Sedlar**
-- Legal name: **Hajduk Lions Spring AAU LLC**
+- Legal name: **Hajduk Lions LLC**
