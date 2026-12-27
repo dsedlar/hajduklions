@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: siteConfig.lynchburgSpringClassic.name,
-  description: `${siteConfig.lynchburgSpringClassic.name} · ${siteConfig.lynchburgSpringClassic.dates} · ${siteConfig.gym.name}, ${siteConfig.location}.`,
+  description: `${siteConfig.lynchburgSpringClassic.name} · Tentative Tournament Schedule · ${siteConfig.lynchburgSpringClassic.dates} · ${siteConfig.gym.name}, ${siteConfig.location}. Dates and events are tentative and subject to change.`,
 };
 
 export default function LynchburgSpringClassicPage() {
@@ -15,13 +15,16 @@ export default function LynchburgSpringClassicPage() {
       <section className="border-b border-white/10">
         <div className="mx-auto w-full max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
           <p className="text-sm font-bold tracking-[0.18em] text-crimson">
-            HOSTED EVENT • MARCH 2027
+            TENTATIVE TOURNAMENT SCHEDULE
           </p>
           <h1 className="font-display mt-2 text-4xl tracking-wide text-paper sm:text-6xl">
             {siteConfig.lynchburgSpringClassic.name.toUpperCase()}
           </h1>
           <p className="mt-4 max-w-3xl text-lg text-white/80">
             {siteConfig.lynchburgSpringClassic.dates}
+          </p>
+          <p className="mt-3 max-w-3xl text-base font-semibold text-white/80">
+            {siteConfig.lynchburgSpringClassic.tentativeNote}
           </p>
           <div className="mt-6">
             <Link
@@ -35,11 +38,14 @@ export default function LynchburgSpringClassicPage() {
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             <article className="rounded-sm border border-white/10 bg-panel p-6">
               <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-                DATES
+                TENTATIVE DATES
               </p>
               <h2 className="font-display mt-2 text-2xl tracking-wide text-paper">
                 {siteConfig.lynchburgSpringClassic.dates}
               </h2>
+              <p className="mt-3 text-sm text-white/70">
+                {siteConfig.lynchburgSpringClassic.tentativeNote}
+              </p>
             </article>
 
             <article className="rounded-sm border border-white/10 bg-panel p-6">

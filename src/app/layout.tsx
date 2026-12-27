@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     default: `${siteConfig.name} | ${siteConfig.location}`,
     template: `%s | ${siteConfig.shortName}`,
   },
-  description: `${siteConfig.tagline}. Family-owned travel basketball led by ${siteConfig.coachName}.`,
+  description: `${siteConfig.tagline}. Run by experienced coaches with proven results and a focus on player development, led by ${siteConfig.coachName}.`,
   icons: {
     icon: "/favicon.png",
     apple: "/hajduk-lions-logo-transparent.png",

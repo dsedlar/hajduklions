@@ -1,6 +1,6 @@
 # Hajduk Lions Spring AAU
 
-Family-owned boys U14 and U17 travel basketball in Lynchburg, VA. This is a Next.js App Router site ready to connect to Vercel.
+Boys U14 and U17 travel basketball in Lynchburg, VA, run by experienced coaches with proven results and a focus on player development. This is a Next.js App Router site ready to connect to Vercel.
 
 ## Local development
 
@@ -27,7 +27,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Spring 2027 season tuition (`$800`) and the public scholarship note
 - Parent handbook PDF at `public/Hajduk-Lions-Parent-Handbook.pdf`
 - Practice days, times, and gym confirmation note
-- 2027 tournament schedule, including the hosted Lynchburg Spring Classic and Big Shots slate
+- Tentative Tournament Schedule, including the hosted Lynchburg Spring Classic and Big Shots slate (dates and events are tentative and subject to change)
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
 - Sponsorship tiers, gear add-ons, and the advertising disclosure
 - Parent FAQ answers for tryouts, tuition, commitment, and communication

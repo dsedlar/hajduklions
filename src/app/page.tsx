@@ -50,8 +50,9 @@ export default function Home() {
               {siteConfig.tagline}
             </p>
             <p className="mt-4 max-w-xl text-base text-white/70">
-              Family-owned travel basketball led by {siteConfig.coachName} and
-              experienced varsity coaching staff. Limited {siteConfig.rosterSize}.
+              Travel basketball run by experienced coaches with proven results
+              and a focus on player development, led by {siteConfig.coachName}{" "}
+              and varsity coaching staff. Limited {siteConfig.rosterSize}.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
@@ -140,7 +141,7 @@ export default function Home() {
           </h2>
           <p className="mt-4 max-w-2xl text-white/75">
             Spring 2027 tryout dates, the {siteConfig.tryoutFee.amount} tryout
-            fee, practices, and the 2027 tournament schedule for U14 and
+            fee, practices, and the Tentative Tournament Schedule for U14 and
             U17 are listed below.{" "}
             {siteConfig.tryouts.sessions
               .map((session) => `${session.group} tryouts run ${session.time}`)
@@ -232,7 +233,7 @@ export default function Home() {
 
           <div id="tournaments" className="mt-10 scroll-mt-28">
             <p className="text-xs font-bold tracking-[0.16em] text-crimson">
-              TOURNAMENTS
+              TENTATIVE TOURNAMENT SCHEDULE
             </p>
             <h3 className="font-display mt-2 text-3xl tracking-wide text-paper sm:text-4xl">
               {siteConfig.tournaments.heading}
@@ -240,7 +241,10 @@ export default function Home() {
             <p className="mt-2 text-sm font-semibold tracking-wide text-white/80">
               {siteConfig.tournaments.audience}
             </p>
-            <p className="mt-3 max-w-2xl text-sm text-white/70">
+            <p className="mt-3 max-w-2xl text-sm font-semibold text-white/80">
+              {siteConfig.tournaments.tentativeNote}
+            </p>
+            <p className="mt-2 max-w-2xl text-sm text-white/70">
               {siteConfig.tournaments.note}
             </p>
 

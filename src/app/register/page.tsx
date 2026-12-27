@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { HandbookDownload } from "@/components/HandbookDownload";
 import { PaymentPlaceholder } from "@/components/PaymentPlaceholder";
 import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
@@ -95,6 +96,26 @@ export default function RegisterPage() {
             <p className="mt-2 text-sm text-white/60">
               {siteConfig.seasonTuition.scholarshipNote}
             </p>
+          </article>
+
+          <article className="mt-4 rounded-sm border border-white/10 bg-panel p-5">
+            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+              TENTATIVE TOURNAMENT SCHEDULE
+            </p>
+            <p className="mt-2 text-lg font-semibold text-paper">
+              {siteConfig.tournaments.heading}
+            </p>
+            <p className="mt-2 text-sm text-white/70">
+              {siteConfig.tournaments.tentativeNote} U14 and U17 weekend events
+              include the Lynchburg Spring Classic and Big Shots dates listed on
+              the homepage.
+            </p>
+            <Link
+              href="/#tournaments"
+              className="mt-3 inline-flex text-sm font-bold text-crimson underline-offset-4 hover:underline"
+            >
+              View Tentative Tournament Schedule
+            </Link>
           </article>
 
           <article className="mt-4 rounded-sm border border-white/10 bg-panel p-5">
