@@ -53,7 +53,7 @@ export default function Home() {
             <p className="mt-4 max-w-xl text-base text-white/70">
               Travel basketball run by experienced coaches with proven results
               and a focus on player development, led by {siteConfig.coachName}{" "}
-              and varsity coaching staff. Limited {siteConfig.rosterSize}.
+              and the Hajduk Lions AAU staff. Limited {siteConfig.rosterSize}.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
@@ -97,8 +97,8 @@ export default function Home() {
             U14 & U17 BOYS
           </h2>
           <p className="mt-4 max-w-2xl text-white/75">
-            Two Spring 2027 rosters, led by {siteConfig.coachName} and experienced
-            varsity coaching staff. Each team is limited to {siteConfig.rosterSize}.{" "}
+            Two Spring 2027 rosters, led by {siteConfig.coachName} and the Hajduk
+            Lions AAU coaching staff. Each team is limited to {siteConfig.rosterSize}.{" "}
             {siteConfig.seasonTuition.label}: {siteConfig.seasonTuition.amount}.
           </p>
           <p className="mt-2 max-w-2xl text-sm text-white/60">

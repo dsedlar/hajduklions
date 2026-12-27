@@ -13,13 +13,11 @@ export function CoachBioCard({
   role,
   summary,
   bio,
-  featured = false,
 }: {
   name: string;
   role: string;
   summary?: string;
   bio: CoachBio;
-  featured?: boolean;
 }) {
   const [open, setOpen] = useState(false);
   const titleId = useId();
@@ -54,35 +52,19 @@ export function CoachBioCard({
 
   return (
     <>
-      <article
-        className={`flex h-full flex-col rounded-sm bg-ink ${
-          featured
-            ? "border border-crimson/40 p-6 sm:p-8"
-            : "border border-white/10 p-6"
-        }`}
-      >
+      <article className="flex h-full flex-col rounded-sm border border-white/10 bg-ink p-6">
         <p className="text-xs font-bold tracking-[0.16em] text-crimson">
           {role.toUpperCase()}
         </p>
-        <h3
-          className={`font-display mt-2 tracking-wide text-paper ${
-            featured ? "text-3xl" : "text-2xl"
-          }`}
-        >
+        <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
           {name}
         </h3>
-        <p
-          className={`mt-4 text-white/75 ${
-            featured ? "max-w-3xl" : "text-sm leading-6"
-          }`}
-        >
-          {cardCopy}
-        </p>
+        <p className="mt-4 text-sm leading-6 text-white/75">{cardCopy}</p>
         {fullBio ? (
           <button
             ref={triggerRef}
             type="button"
-            className="mt-5 inline-flex self-start text-sm font-bold tracking-wide text-crimson underline-offset-4 hover:underline"
+            className="mt-auto inline-flex self-start pt-5 text-sm font-bold tracking-wide text-crimson underline-offset-4 hover:underline"
             onClick={() => setOpen(true)}
           >
             Read full bio
