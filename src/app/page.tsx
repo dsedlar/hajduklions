@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CoachingStaff } from "@/components/CoachingStaff";
+import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
 import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
+import { SeasonSnapshotBand } from "@/components/SeasonSnapshotBand";
 import { SiteShell } from "@/components/SiteShell";
 import { registrationHref, siteConfig } from "@/config/site";
 
@@ -84,6 +86,8 @@ export default function Home() {
         </div>
       </section>
 
+      <SeasonSnapshotBand />
+
       <section className="border-b border-white/10">
         <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
           <PhilosophyBlurb />
@@ -151,17 +155,17 @@ export default function Home() {
           </p>
 
           <div id="tryouts" className="mt-10 grid scroll-mt-28 gap-6 lg:grid-cols-3">
-            <article className="rounded-sm border border-crimson/40 bg-panel p-6">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-6 text-paper">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 TRYOUTS
               </p>
-              <h3 className="font-display mt-2 text-2xl tracking-wide">
+              <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
                 {siteConfig.tryouts.primary.label}
               </h3>
               <p className="mt-3 text-lg font-semibold text-paper">
                 {siteConfig.tryouts.primary.date}
               </p>
-              <ul className="mt-3 space-y-1 text-sm text-white/80">
+              <ul className="mt-3 space-y-1 text-sm text-paper">
                 {siteConfig.tryouts.sessions.map((session) => (
                   <li key={`primary-${session.group}`}>
                     {session.group}: {session.time}
@@ -170,20 +174,20 @@ export default function Home() {
               </ul>
             </article>
 
-            <article className="rounded-sm border border-crimson/40 bg-panel p-6">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-6 text-paper">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 TRYOUTS
               </p>
-              <h3 className="font-display mt-2 text-2xl tracking-wide">
+              <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
                 {siteConfig.tryouts.makeup.label}
               </h3>
-              <p className="mt-3 text-sm text-white/75">
+              <p className="mt-3 text-sm text-paper">
                 {siteConfig.tryouts.makeup.audience}
               </p>
               <p className="mt-3 text-lg font-semibold text-paper">
                 {siteConfig.tryouts.makeup.date}
               </p>
-              <ul className="mt-3 space-y-1 text-sm text-white/80">
+              <ul className="mt-3 space-y-1 text-sm text-paper">
                 {siteConfig.tryouts.sessions.map((session) => (
                   <li key={`makeup-${session.group}`}>
                     {session.group}: {session.time}
@@ -192,14 +196,14 @@ export default function Home() {
               </ul>
             </article>
 
-            <article className="rounded-sm border border-white/10 bg-panel p-6">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-6 text-paper">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 TRYOUT FEE
               </p>
-              <h3 className="font-display mt-2 text-2xl tracking-wide">
+              <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
                 {siteConfig.tryoutFee.amount}
               </h3>
-              <p className="mt-3 text-white/80">{siteConfig.tryoutFee.note}</p>
+              <p className="mt-3 text-paper">{siteConfig.tryoutFee.note}</p>
             </article>
           </div>
 
@@ -214,20 +218,20 @@ export default function Home() {
             <p className="mt-4 text-sm text-white/60">{siteConfig.gym.footnote}</p>
           </article>
 
-          <article className="mt-6 rounded-sm border border-white/10 bg-panel p-6">
-            <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+          <article className="crimson-surface mt-6 rounded-sm bg-crimson p-6 text-paper">
+            <p className="text-xs font-bold tracking-[0.16em] text-paper">
               PRACTICES
             </p>
-            <h3 className="font-display mt-2 text-2xl tracking-wide">
+            <h3 className="font-display mt-2 text-2xl tracking-wide text-paper">
               {siteConfig.practices.label}
             </h3>
             <p className="mt-3 text-lg font-semibold text-paper">
               {siteConfig.practices.days}, {siteConfig.practices.time}
             </p>
-            <p className="mt-3 text-white/80">
+            <p className="mt-3 text-paper">
               {siteConfig.gym.name} ({siteConfig.gym.address})
             </p>
-            <p className="mt-2 text-sm text-white/70">
+            <p className="mt-2 text-sm text-paper">
               {siteConfig.practices.window}. {siteConfig.practices.note}
             </p>
           </article>
@@ -252,9 +256,14 @@ export default function Home() {
             <ol className="mt-6 grid gap-4 md:grid-cols-2">
               {siteConfig.tournaments.events.map((event, index) => {
                 const href = "href" in event ? event.href : undefined;
+                const featured = Boolean(href);
                 const card = (
                   <>
-                    <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+                    <p
+                      className={`text-xs font-bold tracking-[0.16em] ${
+                        featured ? "text-paper" : "text-crimson"
+                      }`}
+                    >
                       WEEKEND {index + 1}
                       {event.days ? ` • ${event.days.toUpperCase()}` : ""}
                     </p>
@@ -264,17 +273,25 @@ export default function Home() {
                     <h4 className="font-display mt-2 text-2xl tracking-wide text-paper">
                       {event.name}
                     </h4>
-                    <p className="mt-3 text-sm text-white/75">
+                    <p
+                      className={`mt-3 text-sm ${
+                        featured ? "text-paper" : "text-white/75"
+                      }`}
+                    >
                       {event.venue}
                       {event.location ? ` · ${event.location}` : ""}
                     </p>
                     {"status" in event && event.status ? (
-                      <p className="mt-2 text-sm italic text-white/60">
+                      <p
+                        className={`mt-2 text-sm italic ${
+                          featured ? "text-paper" : "text-white/60"
+                        }`}
+                      >
                         {event.status}
                       </p>
                     ) : null}
                     {href ? (
-                      <p className="mt-4 text-sm font-bold text-crimson">
+                      <p className="mt-4 text-sm font-bold text-paper">
                         View event & team registration →
                       </p>
                     ) : null}
@@ -286,7 +303,7 @@ export default function Home() {
                     {href ? (
                       <Link
                         href={href}
-                        className="block h-full rounded-sm border border-crimson/40 bg-panel p-5 transition hover:border-crimson sm:p-6"
+                        className="crimson-surface block h-full rounded-sm bg-crimson p-5 text-paper transition hover:bg-[#a50d26] sm:p-6"
                       >
                         {card}
                       </Link>
@@ -300,17 +317,16 @@ export default function Home() {
               })}
             </ol>
           </div>
-
-          <div className="mt-10">
-            <Link
-              href={registerUrl}
-              className="inline-flex items-center justify-center rounded-sm bg-crimson px-6 py-3.5 text-base font-bold text-paper"
-            >
-              Register for Tryouts
-            </Link>
-          </div>
         </div>
       </section>
+
+      <CrimsonCtaBand
+        eyebrow="SPRING 2027 TRYOUTS"
+        heading="REGISTER FOR TRYOUTS"
+        body={`Primary tryouts are ${siteConfig.tryouts.primary.date}. Makeup tryouts are ${siteConfig.tryouts.makeup.date}. Register a U14 or U17 player for Hajduk Lions Spring AAU.`}
+        primary={{ href: registerUrl, label: "Register for Tryouts" }}
+        secondary={{ href: "/#tryouts", label: "View Tryout Details" }}
+      />
 
       <CoachingStaff />
 
@@ -328,27 +344,27 @@ export default function Home() {
               the Hajduk Lions staff directly.
             </p>
           </div>
-          <div className="rounded-sm border border-white/10 bg-ink p-6 sm:p-8">
-            <dl className="space-y-4 text-white/85">
+          <div className="crimson-surface rounded-sm bg-crimson p-6 text-paper sm:p-8">
+            <dl className="space-y-4 text-paper">
               <div>
-                <dt className="text-xs font-bold tracking-[0.16em] text-crimson">
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
                   PROGRAM
                 </dt>
                 <dd className="mt-1 text-lg text-paper">{siteConfig.legalName}</dd>
               </div>
               <div>
-                <dt className="text-xs font-bold tracking-[0.16em] text-crimson">
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
                   COACH
                 </dt>
                 <dd className="mt-1 text-lg text-paper">{siteConfig.staffLabel}</dd>
               </div>
               <div>
-                <dt className="text-xs font-bold tracking-[0.16em] text-crimson">
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
                   EMAIL
                 </dt>
                 <dd className="mt-1 text-lg">
                   <a
-                    className="text-paper underline-offset-4 hover:underline"
+                    className="text-paper underline underline-offset-4 hover:no-underline"
                     href={`mailto:${siteConfig.contactEmail}`}
                   >
                     {siteConfig.contactEmail}
@@ -356,7 +372,7 @@ export default function Home() {
                 </dd>
               </div>
               <div>
-                <dt className="text-xs font-bold tracking-[0.16em] text-crimson">
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
                   LOCATION
                 </dt>
                 <dd className="mt-1 text-lg text-paper">{siteConfig.location}</dd>
