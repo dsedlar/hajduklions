@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
 import { SiteShell } from "@/components/SiteShell";
 import { siteConfig } from "@/config/site";
 
@@ -94,25 +95,19 @@ export default function SponsorshipsPage() {
         </div>
       </section>
 
+      <CrimsonCtaBand
+        eyebrow="CLAIM A TIER"
+        heading="REQUEST A SPONSORSHIP PACKAGE"
+        body={`Businesses can claim a sponsorship tier or request a custom package by emailing ${siteConfig.staffLabel}.`}
+        primary={{
+          href: mailto,
+          label: `Email ${siteConfig.contactEmail}`,
+        }}
+      />
+
       <section className="border-b border-white/10 bg-panel">
-        <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-          <p className="text-sm font-bold tracking-[0.18em] text-crimson">
-            CLAIM A TIER
-          </p>
-          <h2 className="font-display mt-2 text-4xl tracking-wide text-paper">
-            REQUEST A SPONSORSHIP PACKAGE
-          </h2>
-          <p className="mt-4 max-w-2xl text-white/75">
-            Businesses can claim a sponsorship tier or request a custom package
-            by emailing {siteConfig.staffLabel}.
-          </p>
-          <a
-            href={mailto}
-            className="mt-6 inline-flex items-center justify-center rounded-sm bg-crimson px-6 py-3.5 text-base font-bold text-paper"
-          >
-            Email {siteConfig.contactEmail}
-          </a>
-          <p className="mt-8 max-w-3xl text-sm leading-6 text-white/55">
+        <div className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
+          <p className="max-w-3xl text-sm leading-6 text-white/70">
             {siteConfig.sponsorships.disclosure}
           </p>
         </div>

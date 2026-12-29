@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HandbookDownload } from "@/components/HandbookDownload";
 import { SiteShell } from "@/components/SiteShell";
@@ -69,14 +70,14 @@ export default function FaqPage() {
             {siteConfig.faq.tuition.heading}
           </h2>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
-            <article className="rounded-sm border border-crimson/40 bg-ink p-6">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-6 text-paper">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 INCLUDED IN {siteConfig.seasonTuition.amount} TUITION
               </p>
-              <ul className="mt-4 space-y-3 text-sm leading-6 text-white/80 sm:text-base">
+              <ul className="mt-4 space-y-3 text-sm leading-6 text-paper sm:text-base">
                 {siteConfig.faq.tuition.included.map((item) => (
                   <li key={item} className="flex gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-crimson" />
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-paper" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -113,34 +114,16 @@ export default function FaqPage() {
         </div>
       </section>
 
-      <section className="border-b border-white/10 bg-panel">
-        <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-          <p className="text-sm font-bold tracking-[0.18em] text-crimson">
-            NEXT STEP
-          </p>
-          <h2 className="font-display mt-2 text-4xl tracking-wide text-paper">
-            READY FOR TRYOUTS?
-          </h2>
-          <p className="mt-4 max-w-2xl text-white/75">
-            Register a U14 or U17 player, or email {siteConfig.staffLabel} with
-            any remaining questions.
-          </p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-            <Link
-              href={registrationHref()}
-              className="inline-flex items-center justify-center rounded-sm bg-crimson px-6 py-3.5 text-base font-bold text-paper"
-            >
-              Register for Tryouts
-            </Link>
-            <a
-              href={mailto}
-              className="inline-flex items-center justify-center rounded-sm border border-white/25 px-6 py-3.5 text-base font-bold text-paper"
-            >
-              Email {siteConfig.contactEmail}
-            </a>
-          </div>
-        </div>
-      </section>
+      <CrimsonCtaBand
+        eyebrow="NEXT STEP"
+        heading="READY FOR TRYOUTS?"
+        body={`Register a U14 or U17 player, or email ${siteConfig.staffLabel} with any remaining questions.`}
+        primary={{ href: registrationHref(), label: "Register for Tryouts" }}
+        secondary={{
+          href: mailto,
+          label: `Email ${siteConfig.contactEmail}`,
+        }}
+      />
     </SiteShell>
   );
 }

@@ -38,14 +38,14 @@ export default function RegisterPage() {
           </div>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            <article className="rounded-sm border border-crimson/40 bg-panel p-5">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-5 text-paper">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 {siteConfig.tryouts.primary.label.toUpperCase()}
               </p>
               <p className="mt-2 text-lg font-semibold text-paper">
                 {siteConfig.tryouts.primary.date}
               </p>
-              <ul className="mt-2 space-y-1 text-sm text-white/80">
+              <ul className="mt-2 space-y-1 text-sm text-paper">
                 {siteConfig.tryouts.sessions.map((session) => (
                   <li key={`register-primary-${session.group}`}>
                     {session.group}: {session.time}
@@ -53,17 +53,17 @@ export default function RegisterPage() {
                 ))}
               </ul>
             </article>
-            <article className="rounded-sm border border-crimson/40 bg-panel p-5">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-5 text-paper">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 {siteConfig.tryouts.makeup.label.toUpperCase()}
               </p>
-              <p className="mt-2 text-sm text-white/75">
+              <p className="mt-2 text-sm text-paper">
                 {siteConfig.tryouts.makeup.audience}
               </p>
               <p className="mt-2 text-lg font-semibold text-paper">
                 {siteConfig.tryouts.makeup.date}
               </p>
-              <ul className="mt-2 space-y-1 text-sm text-white/80">
+              <ul className="mt-2 space-y-1 text-sm text-paper">
                 {siteConfig.tryouts.sessions.map((session) => (
                   <li key={`register-makeup-${session.group}`}>
                     {session.group}: {session.time}

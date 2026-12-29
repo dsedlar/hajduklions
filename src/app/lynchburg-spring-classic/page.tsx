@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
 import { SiteShell } from "@/components/SiteShell";
 import { TournamentRegisterForm } from "@/components/TournamentRegisterForm";
 import { siteConfig } from "@/config/site";
@@ -62,25 +63,25 @@ export default function LynchburgSpringClassicPage() {
               <p className="mt-3 text-sm text-white/60">{siteConfig.gym.footnote}</p>
             </article>
 
-            <article className="rounded-sm border border-white/10 bg-panel p-6 md:col-span-2">
-              <p className="text-xs font-bold tracking-[0.16em] text-crimson">
+            <article className="crimson-surface rounded-sm bg-crimson p-6 text-paper md:col-span-2">
+              <p className="text-xs font-bold tracking-[0.16em] text-paper">
                 FORMAT & CAPACITY
               </p>
               <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                <li className="text-white/80">
+                <li className="text-paper">
                   {siteConfig.lynchburgSpringClassic.format.teamCap}
                 </li>
-                <li className="text-white/80">
+                <li className="text-paper">
                   {siteConfig.lynchburgSpringClassic.format.divisionsLabel}
                 </li>
-                <li className="text-white/80">
+                <li className="text-paper">
                   {siteConfig.lynchburgSpringClassic.format.courts}
                 </li>
-                <li className="text-white/80">
+                <li className="text-paper">
                   {siteConfig.lynchburgSpringClassic.format.guarantee}
                 </li>
               </ul>
-              <p className="mt-4 text-sm text-white/60">
+              <p className="mt-4 text-sm text-paper">
                 {siteConfig.lynchburgSpringClassic.format.extras}
               </p>
             </article>
@@ -117,6 +118,16 @@ export default function LynchburgSpringClassicPage() {
           </div>
         </div>
       </section>
+
+      <CrimsonCtaBand
+        eyebrow="TEAM REGISTRATION"
+        heading="ENTER YOUR TEAM"
+        body={`Outside AAU and travel teams can submit an entry for ${siteConfig.lynchburgSpringClassic.name}. ${siteConfig.lynchburgSpringClassic.entryFee.registrationNote}.`}
+        primary={{
+          href: "/lynchburg-spring-classic#register",
+          label: "Team Registration",
+        }}
+      />
 
       <section id="register" className="scroll-mt-28">
         <div className="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
