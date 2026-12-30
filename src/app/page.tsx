@@ -77,9 +77,9 @@ export default function Home() {
             <Image
               src="/hajduk-lions-logo-transparent.png"
               alt="Hajduk Lions lion logo"
-              width={420}
-              height={420}
-              className="h-auto w-[min(100%,320px)] bg-transparent object-contain sm:w-[380px] lg:w-[420px]"
+              width={1024}
+              height={1400}
+              className="h-auto w-[min(100%,220px)] bg-transparent object-contain sm:w-[260px] lg:w-[300px]"
               priority
             />
           </div>

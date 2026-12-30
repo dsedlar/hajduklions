@@ -20,9 +20,9 @@ export function Navbar() {
           <Image
             src="/hajduk-lions-logo-navbar.png"
             alt="Hajduk Lions"
-            width={48}
-            height={48}
-            className="h-11 w-11 shrink-0 bg-transparent object-contain"
+            width={36}
+            height={49}
+            className="h-12 w-auto shrink-0 bg-transparent object-contain"
             priority
           />
           <span className="font-display truncate text-lg tracking-[0.14em] text-paper sm:text-xl">
@@ -76,18 +76,6 @@ export function Navbar() {
           id="mobile-menu"
           className="border-t border-white/10 bg-panel px-4 py-4 xl:hidden"
         >
-          <div className="mb-4 flex items-center gap-2.5">
-            <Image
-              src="/hajduk-lions-logo-navbar.png"
-              alt=""
-              width={40}
-              height={40}
-              className="h-10 w-10 bg-transparent object-contain"
-            />
-            <span className="font-display tracking-[0.14em] text-paper">
-              {siteConfig.shortName}
-            </span>
-          </div>
           <nav className="flex flex-col gap-1" aria-label="Mobile">
             {navLinks.map((link) => (
               <Link

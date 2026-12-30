@@ -91,13 +91,22 @@ Any URL that accepts `POST` `application/json` works: Zapier Catch Hook, Make, n
 
 ## Logos
 
-- `public/hajduk-lions-logo-transparent.png` — master transparent lion
-- `public/hajduk-lions-logo-navbar.png` — same lion with a crisp 3–4px white outline for the dark navbar
+- `scripts/logo-source-lion.png` — original uploaded lion mark
+- `public/hajduk-lions-logo.svg` / `public/hajduk-lions-logo-transparent.png` — crimson `#C8102E` master with a transparent outer field and white face/mane cutouts
+- `public/hajduk-lions-logo-navbar.png` — same crimson mark for the dark navbar, hero, and footer
+- `public/hajduk-lions-logo-knockout.svg` / `public/hajduk-lions-logo-knockout.png` — all-white knockout for solid crimson `#C8102E` surfaces
+- `public/favicon.ico`, `public/favicon.png`, `public/apple-touch-icon.png`, `public/og.png` — browser, home-screen, and social images
 
-Regenerate the navbar file after replacing the master logo:
+Regenerate every logo variant from the source mark:
 
 ```bash
-python3 scripts/generate-navbar-logo.py
+python3 scripts/generate-logos.py
+```
+
+The generator needs Python Pillow, NumPy, OpenCV, Potrace, and ImageMagick. After regenerating the master PNG, stamp the new mark onto the parent handbook without changing handbook copy:
+
+```bash
+python3 scripts/update-handbook-logo.py
 ```
 
 The top-left navbar lion sits directly on the black header. Do not put a white box behind it.

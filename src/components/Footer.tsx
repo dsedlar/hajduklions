@@ -16,9 +16,9 @@ export function Footer() {
           <Image
             src="/hajduk-lions-logo-navbar.png"
             alt=""
-            width={44}
-            height={44}
-            className="h-11 w-11 bg-transparent object-contain"
+            width={38}
+            height={52}
+            className="h-[52px] w-auto bg-transparent object-contain"
           />
           <div>
             <p className="font-display tracking-[0.14em] text-paper">
