@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
 import { EmailLink } from "@/components/EmailLink";
 import { SiteShell } from "@/components/SiteShell";
+import { SponsorALionSection } from "@/components/SponsorALionSection";
 import { mailtoHref, siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Sponsorships",
-  description: `${siteConfig.sponsorships.headline}. Advertising packages for local Lynchburg and Central Virginia businesses.`,
+  description: `${siteConfig.sponsorships.headline}. Sponsor a Lion player scholarships and advertising packages for local Lynchburg and Central Virginia businesses.`,
 };
 
 export default function SponsorshipsPage() {
@@ -47,6 +48,8 @@ export default function SponsorshipsPage() {
           </div>
         </div>
       </section>
+
+      <SponsorALionSection />
 
       <section className="border-b border-white/10 bg-panel">
         <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">

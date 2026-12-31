@@ -6,6 +6,7 @@ import { EmailLink } from "@/components/EmailLink";
 import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
 import { SeasonSnapshotBand } from "@/components/SeasonSnapshotBand";
 import { SiteShell } from "@/components/SiteShell";
+import { SponsorALionCallout } from "@/components/SponsorALionCallout";
 import { registrationHref, siteConfig } from "@/config/site";
 
 const teams = [
@@ -109,6 +110,7 @@ export default function Home() {
           <p className="mt-2 max-w-2xl text-sm text-white/60">
             {siteConfig.seasonTuition.scholarshipNote}
           </p>
+          <SponsorALionCallout />
 
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {teams.map((team) => (

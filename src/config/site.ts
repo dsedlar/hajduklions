@@ -394,6 +394,45 @@ export const siteConfig = {
     ],
     disclosure:
       "Hajduk Lions LLC is a for-profit Virginia LLC. Sponsorship packages are structured as business advertising and marketing sponsorships (not charitable donations). Businesses should consult their CPA regarding deductibility under IRC Section 162.",
+    sponsorALion: {
+      href: "/sponsorships#sponsor-a-lion",
+      headline: "Sponsor a Lion",
+      subtitle:
+        "Player Access & Scholarship Support for Student-Athletes in Need",
+      inquirySubject: "Sponsor a Lion — Player Scholarship Inquiry",
+      intro:
+        "Families, community members, and local businesses can directly underwrite AAU participation for deserving Lynchburg-area student-athletes who have the talent and work ethic to compete with Hajduk Lions AAU but need financial assistance.",
+      allocation:
+        "Scholarship funds are allocated objectively based on financial need strictly for Hajduk Lions AAU participation. Sponsors may choose public recognition or anonymous giving.",
+      tiers: [
+        {
+          name: "Full Season Player Sponsor",
+          price: "$800",
+          details:
+            "Covers 100% of one student-athlete's 2027 AAU season tuition and uniform.",
+        },
+        {
+          name: "Half Season Player Sponsor",
+          price: "$400",
+          details:
+            "Covers 50% of one student-athlete's 2027 AAU season tuition.",
+        },
+        {
+          name: "Gear & Travel Supporter",
+          price: "$250",
+          details:
+            "Helps offset uniform, tournament entry, and team travel costs.",
+        },
+      ],
+      legal:
+        "Hajduk Lions LLC is a standalone Virginia for-profit LLC (not a 501(c)(3) nonprofit), so Sponsor a Lion contributions are direct program sponsorships and are not tax-deductible charitable donations. Business sponsors seeking marketing or advertising recognition should consult their tax advisor. Sponsor a Lion tuition assistance applies strictly to Hajduk Lions AAU and has zero connection to any school admissions, recruiting, or varsity athletics.",
+      homepage: {
+        eyebrow: "SPONSOR A LION",
+        heading: "Support a student-athlete in need",
+        body: "Sponsor a Lion is a player scholarship. Families, community members, and local businesses can underwrite Hajduk Lions AAU participation for a Lynchburg-area student-athlete who needs financial assistance.",
+        cta: "See Sponsor a Lion",
+      },
+    },
   },
 
   scholarship: {

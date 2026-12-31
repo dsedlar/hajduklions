@@ -29,7 +29,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Practice days, times, and gym confirmation note
 - Tentative Tournament Schedule, including the hosted Lynchburg Spring Classic and Big Shots slate (dates and events are tentative and subject to change)
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
-- Sponsorship tiers, gear add-ons, and the advertising disclosure
+- Sponsorship tiers, gear add-ons, the advertising disclosure, and Sponsor a Lion player scholarship tiers
 - Parent FAQ answers for tryouts, tuition, commitment, and communication
 - About Us staff names, roles, card summaries, and full coach bios
 - Public contact emails:
