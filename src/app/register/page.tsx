@@ -25,7 +25,7 @@ export default function RegisterPage() {
             PLAYER REGISTRATION
           </h1>
           <p className="mt-4 text-white/75">
-            Register a U14 or U17 player for Hajduk Lions Spring AAU.{" "}
+            Register a U14 or U17 player for Hajduk Lions AAU.{" "}
             {siteConfig.coachName} and staff will follow up with check-in
             details and next steps. Tryout questions:{" "}
             <EmailLink

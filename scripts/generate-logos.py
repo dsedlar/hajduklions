@@ -274,7 +274,7 @@ def make_og(mark: Image.Image, out: Path) -> None:
     lion.thumbnail((430, 540), Image.Resampling.LANCZOS)
     canvas.alpha_composite(lion, (78, (height - lion.height) // 2))
     draw.text((540, 214), "HAJDUK LIONS", font=load_font(76), fill=(255, 255, 255, 255))
-    draw.text((540, 312), "SPRING AAU", font=load_font(76), fill=(200, 16, 46, 255))
+    draw.text((540, 312), "AAU", font=load_font(76), fill=(200, 16, 46, 255))
     draw.text(
         (540, 424),
         "Boys U14 & U17  ·  Lynchburg, VA",
@@ -374,11 +374,11 @@ def main() -> None:
     make_og(master, PUBLIC / "og.png")
     make_og(master, APP / "opengraph-image.png")
     (APP / "opengraph-image.alt.txt").write_text(
-        "Hajduk Lions Spring AAU lion mark\n"
+        "Hajduk Lions AAU lion mark\n"
     )
     make_og(master, APP / "twitter-image.png")
     (APP / "twitter-image.alt.txt").write_text(
-        "Hajduk Lions Spring AAU lion mark\n"
+        "Hajduk Lions AAU lion mark\n"
     )
 
     print(f"Wrote logo variants from {SRC}")
