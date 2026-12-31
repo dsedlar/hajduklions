@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useMemo, useState } from "react";
+import { EmailLink } from "@/components/EmailLink";
 import { siteConfig } from "@/config/site";
 import {
   validateRegistration,
@@ -82,7 +83,9 @@ export function RegisterForm() {
       setMessage(data.message ?? "Registration received.");
     } catch {
       setStatus("error");
-      setMessage("Network error. Please try again or email Coach Sedlar.");
+      setMessage(
+        `Network error. Please try again or email ${siteConfig.emails.tryouts}.`,
+      );
     }
   }
 
@@ -115,12 +118,11 @@ export function RegisterForm() {
           </li>
           <li>
             Questions? Email{" "}
-            <a
+            <EmailLink
+              email={siteConfig.emails.tryouts}
+              subject="Hajduk Lions Spring 2027 tryout question"
               className="text-paper underline-offset-4 hover:underline"
-              href={`mailto:${siteConfig.contactEmail}`}
-            >
-              {siteConfig.contactEmail}
-            </a>
+            />
             .
           </li>
         </ol>

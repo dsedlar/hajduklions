@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
+import { EmailLink } from "@/components/EmailLink";
 import { SiteShell } from "@/components/SiteShell";
-import { siteConfig } from "@/config/site";
+import { mailtoHref, siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Sponsorships",
@@ -9,9 +10,11 @@ export const metadata: Metadata = {
 };
 
 export default function SponsorshipsPage() {
-  const mailto = `mailto:${siteConfig.contactEmail}?subject=${encodeURIComponent(
+  const sponsorEmail = siteConfig.emails.sponsors;
+  const mailto = mailtoHref(
+    sponsorEmail,
     "Hajduk Lions Spring AAU sponsorship inquiry",
-  )}`;
+  );
 
   return (
     <SiteShell>
@@ -26,13 +29,21 @@ export default function SponsorshipsPage() {
           <p className="mt-5 max-w-3xl text-lg text-white/80">
             {siteConfig.sponsorships.pitch}
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href={mailto}
               className="inline-flex items-center justify-center rounded-sm bg-crimson px-6 py-3.5 text-base font-bold text-paper"
             >
               Inquire About Sponsorship
             </a>
+            <p className="text-sm text-white/75 sm:text-base">
+              Email{" "}
+              <EmailLink
+                email={sponsorEmail}
+                subject="Hajduk Lions Spring AAU sponsorship inquiry"
+                className="font-semibold text-paper underline-offset-4 hover:underline"
+              />
+            </p>
           </div>
         </div>
       </section>
@@ -98,10 +109,21 @@ export default function SponsorshipsPage() {
       <CrimsonCtaBand
         eyebrow="CLAIM A TIER"
         heading="REQUEST A SPONSORSHIP PACKAGE"
-        body={`Businesses can claim a sponsorship tier or request a custom package by emailing ${siteConfig.staffLabel}.`}
+        body={
+          <>
+            Businesses can claim a sponsorship tier or request a custom package
+            by emailing{" "}
+            <EmailLink
+              email={sponsorEmail}
+              subject="Hajduk Lions Spring AAU sponsorship inquiry"
+              className="font-semibold text-paper underline underline-offset-4 hover:no-underline"
+            />
+            .
+          </>
+        }
         primary={{
           href: mailto,
-          label: `Email ${siteConfig.contactEmail}`,
+          label: `Email ${sponsorEmail}`,
         }}
       />
 

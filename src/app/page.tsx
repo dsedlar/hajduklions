@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CoachingStaff } from "@/components/CoachingStaff";
 import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
+import { EmailLink } from "@/components/EmailLink";
 import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
 import { SeasonSnapshotBand } from "@/components/SeasonSnapshotBand";
 import { SiteShell } from "@/components/SiteShell";
@@ -216,6 +217,14 @@ export default function Home() {
             </h3>
             <p className="mt-3 text-white/80">{siteConfig.gym.address}</p>
             <p className="mt-4 text-sm text-white/60">{siteConfig.gym.footnote}</p>
+            <p className="mt-4 text-sm text-white/75">
+              Tryout questions:{" "}
+              <EmailLink
+                email={siteConfig.emails.tryouts}
+                subject="Hajduk Lions Spring 2027 tryout question"
+                className="font-semibold text-paper underline-offset-4 hover:underline"
+              />
+            </p>
           </article>
 
           <article className="crimson-surface mt-6 rounded-sm bg-crimson p-6 text-paper">
@@ -323,7 +332,19 @@ export default function Home() {
       <CrimsonCtaBand
         eyebrow="SPRING 2027 TRYOUTS"
         heading="REGISTER FOR TRYOUTS"
-        body={`Primary tryouts are ${siteConfig.tryouts.primary.date}. Makeup tryouts are ${siteConfig.tryouts.makeup.date}. Register a U14 or U17 player for Hajduk Lions Spring AAU.`}
+        body={
+          <>
+            Primary tryouts are {siteConfig.tryouts.primary.date}. Makeup tryouts
+            are {siteConfig.tryouts.makeup.date}. Register a U14 or U17 player
+            for Hajduk Lions Spring AAU, or email{" "}
+            <EmailLink
+              email={siteConfig.emails.tryouts}
+              subject="Hajduk Lions Spring 2027 tryout question"
+              className="font-semibold text-paper underline underline-offset-4 hover:no-underline"
+            />{" "}
+            with tryout questions.
+          </>
+        }
         primary={{ href: registerUrl, label: "Register for Tryouts" }}
         secondary={{ href: "/#tryouts", label: "View Tryout Details" }}
       />
@@ -341,7 +362,13 @@ export default function Home() {
             </h2>
             <p className="mt-4 max-w-xl text-white/75">
               Questions about tryouts, rosters, or the Spring 2027 schedule? Reach
-              the Hajduk Lions staff directly.
+              the Hajduk Lions staff directly. General questions go to{" "}
+              <EmailLink
+                email={siteConfig.emails.general}
+                subject="Hajduk Lions general inquiry"
+                className="font-semibold text-paper underline-offset-4 hover:underline"
+              />
+              .
             </p>
           </div>
           <div className="crimson-surface rounded-sm bg-crimson p-6 text-paper sm:p-8">
@@ -363,12 +390,59 @@ export default function Home() {
                   EMAIL
                 </dt>
                 <dd className="mt-1 text-lg">
-                  <a
+                  <EmailLink
+                    email={siteConfig.emails.general}
+                    subject="Hajduk Lions general inquiry"
                     className="text-paper underline underline-offset-4 hover:no-underline"
-                    href={`mailto:${siteConfig.contactEmail}`}
-                  >
-                    {siteConfig.contactEmail}
-                  </a>
+                  />
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
+                  TRYOUTS
+                </dt>
+                <dd className="mt-1 text-lg">
+                  <EmailLink
+                    email={siteConfig.emails.tryouts}
+                    subject="Hajduk Lions Spring 2027 tryout question"
+                    className="text-paper underline underline-offset-4 hover:no-underline"
+                  />
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
+                  SPONSORSHIPS
+                </dt>
+                <dd className="mt-1 text-lg">
+                  <EmailLink
+                    email={siteConfig.emails.sponsors}
+                    subject="Hajduk Lions Spring AAU sponsorship inquiry"
+                    className="text-paper underline underline-offset-4 hover:no-underline"
+                  />
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
+                  TOURNAMENTS
+                </dt>
+                <dd className="mt-1 text-lg">
+                  <EmailLink
+                    email={siteConfig.emails.tournaments}
+                    subject="Lynchburg Spring Classic team entry inquiry"
+                    className="text-paper underline underline-offset-4 hover:no-underline"
+                  />
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs font-bold tracking-[0.16em] text-paper">
+                  COACHING STAFF
+                </dt>
+                <dd className="mt-1 text-lg">
+                  <EmailLink
+                    email={siteConfig.emails.coach}
+                    subject="Hajduk Lions coaching staff inquiry"
+                    className="text-paper underline underline-offset-4 hover:no-underline"
+                  />
                 </dd>
               </div>
               <div>

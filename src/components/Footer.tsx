@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { EmailLink } from "@/components/EmailLink";
 import { registrationHref, siteConfig } from "@/config/site";
 
 export function Footer() {
@@ -30,12 +31,11 @@ export function Footer() {
 
         <div className="text-sm text-white/75">
           <p>{siteConfig.location}</p>
-          <a
+          <EmailLink
+            email={siteConfig.emails.general}
+            subject="Hajduk Lions general inquiry"
             className="text-paper underline-offset-4 hover:underline"
-            href={`mailto:${siteConfig.contactEmail}`}
-          >
-            {siteConfig.contactEmail}
-          </a>
+          />
           <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
             <Link
               href={siteConfig.sponsorships.href}

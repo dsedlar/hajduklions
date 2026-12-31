@@ -74,7 +74,7 @@ export async function POST(request: Request) {
           {
             ok: false,
             message:
-              "Registration could not be delivered. Please email Coach Sedlar and we will confirm your spot.",
+              `Registration could not be delivered. Please email ${siteConfig.emails.tryouts} and we will confirm your spot.`,
           },
           { status: 502 },
         );
@@ -84,7 +84,7 @@ export async function POST(request: Request) {
         {
           ok: false,
           message:
-            "Registration could not be delivered. Please email Coach Sedlar and we will confirm your spot.",
+            `Registration could not be delivered. Please email ${siteConfig.emails.tryouts} and we will confirm your spot.`,
         },
         { status: 502 },
       );

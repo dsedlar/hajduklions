@@ -75,7 +75,7 @@ export async function POST(request: Request) {
           {
             ok: false,
             message:
-              "The application could not be delivered. Please email Coach Sedlar and we will follow up privately.",
+              `The application could not be delivered. Please email ${siteConfig.emails.coach} and we will follow up privately.`,
           },
           { status: 502 },
         );
@@ -85,7 +85,7 @@ export async function POST(request: Request) {
         {
           ok: false,
           message:
-            "The application could not be delivered. Please email Coach Sedlar and we will follow up privately.",
+            `The application could not be delivered. Please email ${siteConfig.emails.coach} and we will follow up privately.`,
         },
         { status: 502 },
       );

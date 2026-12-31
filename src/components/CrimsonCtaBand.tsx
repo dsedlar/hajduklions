@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 type CtaLink = {
   href: string;
@@ -43,7 +44,7 @@ export function CrimsonCtaBand({
 }: {
   eyebrow: string;
   heading: string;
-  body: string;
+  body: ReactNode;
   primary: CtaLink;
   secondary?: CtaLink;
 }) {

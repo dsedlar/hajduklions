@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useState } from "react";
+import { EmailLink } from "@/components/EmailLink";
 import { siteConfig } from "@/config/site";
 import {
   validateScholarshipApplication,
@@ -81,7 +82,9 @@ export function ScholarshipApplyForm() {
       setMessage(data.message ?? "Application received.");
     } catch {
       setStatus("error");
-      setMessage("Network error. Please try again or email Coach Sedlar.");
+      setMessage(
+        `Network error. Please try again or email ${siteConfig.emails.coach}.`,
+      );
     }
   }
 
@@ -109,12 +112,11 @@ export function ScholarshipApplyForm() {
           </li>
           <li>
             Questions? Email{" "}
-            <a
+            <EmailLink
+              email={siteConfig.emails.coach}
+              subject="Hajduk Lions scholarship question"
               className="text-paper underline-offset-4 hover:underline"
-              href={`mailto:${siteConfig.contactEmail}`}
-            >
-              {siteConfig.contactEmail}
-            </a>
+            />
             .
           </li>
         </ol>

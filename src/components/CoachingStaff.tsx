@@ -1,4 +1,5 @@
 import { CoachBioCard } from "@/components/CoachBioCard";
+import { EmailLink } from "@/components/EmailLink";
 import { siteConfig } from "@/config/site";
 
 export function CoachingStaff() {
@@ -14,6 +15,14 @@ export function CoachingStaff() {
           PROGRAM LEADERSHIP
         </h2>
         <p className="mt-4 max-w-2xl text-white/75">{about.intro}</p>
+        <p className="mt-3 max-w-2xl text-white/75">
+          Coaching and staff inquiries:{" "}
+          <EmailLink
+            email={siteConfig.emails.coach}
+            subject="Hajduk Lions coaching staff inquiry"
+            className="font-semibold text-paper underline-offset-4 hover:underline"
+          />
+        </p>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           {about.staff.map((coach) => (
