@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CrimsonCtaBand } from "@/components/CrimsonCtaBand";
+import { EmailLink } from "@/components/EmailLink";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { HandbookDownload } from "@/components/HandbookDownload";
 import { SiteShell } from "@/components/SiteShell";
-import { registrationHref, siteConfig } from "@/config/site";
+import { mailtoHref, registrationHref, siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Parent FAQ",
@@ -12,9 +13,11 @@ export const metadata: Metadata = {
 };
 
 export default function FaqPage() {
-  const mailto = `mailto:${siteConfig.contactEmail}?subject=${encodeURIComponent(
+  const faqEmail = siteConfig.emails.general;
+  const mailto = mailtoHref(
+    faqEmail,
     "Hajduk Lions Spring AAU parent question",
-  )}`;
+  );
 
   return (
     <SiteShell>
@@ -28,12 +31,11 @@ export default function FaqPage() {
           </h1>
           <p className="mt-5 max-w-3xl text-lg text-white/80">
             {siteConfig.faq.intro}{" "}
-            <a
-              href={mailto}
+            <EmailLink
+              email={faqEmail}
+              subject="Hajduk Lions Spring AAU parent question"
               className="font-semibold text-paper underline-offset-4 hover:underline"
-            >
-              {siteConfig.contactEmail}
-            </a>
+            />
             .
           </p>
           <div className="mt-8">
@@ -121,7 +123,7 @@ export default function FaqPage() {
         primary={{ href: registrationHref(), label: "Register for Tryouts" }}
         secondary={{
           href: mailto,
-          label: `Email ${siteConfig.contactEmail}`,
+          label: `Email ${faqEmail}`,
         }}
       />
     </SiteShell>

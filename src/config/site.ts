@@ -16,7 +16,17 @@ export const siteConfig = {
   coachName: "Coach Sedlar",
   staffLabel: "Coach Sedlar & Staff",
 
-  /** Placeholder inbox — replace with the live Hajduk Lions address. */
+  /**
+   * Public Zoho aliases. Keep billing@ and darko@ off marketing pages.
+   * contactEmail stays as the general inbox for footer, FAQ, and main contact.
+   */
+  emails: {
+    general: "info@hajduklions.com",
+    tryouts: "tryouts@hajduklions.com",
+    sponsors: "sponsors@hajduklions.com",
+    tournaments: "tournaments@hajduklions.com",
+    coach: "coach@hajduklions.com",
+  },
   contactEmail: "info@hajduklions.com",
 
   gym: {
@@ -432,4 +442,11 @@ export const navLinks = [
 
 export function registrationHref(): string {
   return siteConfig.externalRegistrationUrl || "/register";
+}
+
+export function mailtoHref(email: string, subject?: string): string {
+  if (!subject) {
+    return `mailto:${email}`;
+  }
+  return `mailto:${email}?subject=${encodeURIComponent(subject)}`;
 }

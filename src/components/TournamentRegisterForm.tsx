@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useState } from "react";
+import { EmailLink } from "@/components/EmailLink";
 import { siteConfig } from "@/config/site";
 import {
   validateTournamentRegistration,
@@ -86,7 +87,9 @@ export function TournamentRegisterForm() {
       setMessage(data.message ?? "Team registration received.");
     } catch {
       setStatus("error");
-      setMessage("Network error. Please try again or email Coach Sedlar.");
+      setMessage(
+        `Network error. Please try again or email ${siteConfig.emails.tournaments}.`,
+      );
     }
   }
 
@@ -118,12 +121,11 @@ export function TournamentRegisterForm() {
           </li>
           <li>
             Questions? Email{" "}
-            <a
+            <EmailLink
+              email={siteConfig.emails.tournaments}
+              subject="Lynchburg Spring Classic team entry inquiry"
               className="text-paper underline-offset-4 hover:underline"
-              href={`mailto:${siteConfig.contactEmail}`}
-            >
-              {siteConfig.contactEmail}
-            </a>
+            />
             .
           </li>
         </ol>

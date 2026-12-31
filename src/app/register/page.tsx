@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmailLink } from "@/components/EmailLink";
 import { HandbookDownload } from "@/components/HandbookDownload";
 import { PaymentPlaceholder } from "@/components/PaymentPlaceholder";
 import { PhilosophyBlurb } from "@/components/PhilosophyBlurb";
@@ -26,7 +27,13 @@ export default function RegisterPage() {
           <p className="mt-4 text-white/75">
             Register a U14 or U17 player for Hajduk Lions Spring AAU.{" "}
             {siteConfig.coachName} and staff will follow up with check-in
-            details and next steps.
+            details and next steps. Tryout questions:{" "}
+            <EmailLink
+              email={siteConfig.emails.tryouts}
+              subject="Hajduk Lions Spring 2027 tryout question"
+              className="font-semibold text-paper underline-offset-4 hover:underline"
+            />
+            .
           </p>
 
           <div className="mt-6">

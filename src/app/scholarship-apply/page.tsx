@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { EmailLink } from "@/components/EmailLink";
 import { ScholarshipApplyForm } from "@/components/ScholarshipApplyForm";
 import { SiteShell } from "@/components/SiteShell";
 import { siteConfig } from "@/config/site";
@@ -27,6 +28,13 @@ export default function ScholarshipApplyPage() {
             This page is for families whose player has already been offered a
             Hajduk Lions roster spot. Share only what you are comfortable
             sharing. {siteConfig.staffLabel} will review every note privately.
+            Questions:{" "}
+            <EmailLink
+              email={siteConfig.emails.coach}
+              subject="Hajduk Lions scholarship question"
+              className="font-semibold text-paper underline-offset-4 hover:underline"
+            />
+            .
           </p>
           <p className="mt-3 text-sm text-white/60">
             No Social Security numbers, tax forms, or document uploads are
