@@ -13,7 +13,7 @@ export default function SponsorshipsPage() {
   const sponsorEmail = siteConfig.emails.sponsors;
   const mailto = mailtoHref(
     sponsorEmail,
-    "Hajduk Lions Spring AAU sponsorship inquiry",
+    "Hajduk Lions AAU sponsorship inquiry",
   );
 
   return (
@@ -40,7 +40,7 @@ export default function SponsorshipsPage() {
               Email{" "}
               <EmailLink
                 email={sponsorEmail}
-                subject="Hajduk Lions Spring AAU sponsorship inquiry"
+                subject="Hajduk Lions AAU sponsorship inquiry"
                 className="font-semibold text-paper underline-offset-4 hover:underline"
               />
             </p>
@@ -115,7 +115,7 @@ export default function SponsorshipsPage() {
             by emailing{" "}
             <EmailLink
               email={sponsorEmail}
-              subject="Hajduk Lions Spring AAU sponsorship inquiry"
+              subject="Hajduk Lions AAU sponsorship inquiry"
               className="font-semibold text-paper underline underline-offset-4 hover:no-underline"
             />
             .

@@ -51,7 +51,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Hajduk Lions Spring AAU lion mark",
+        alt: "Hajduk Lions AAU lion mark",
       },
     ],
   },

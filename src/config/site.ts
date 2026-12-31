@@ -1,5 +1,5 @@
 /**
- * Hajduk Lions Spring AAU — editable site config
+ * Hajduk Lions AAU — editable site config
  *
  * Darko: change dates, gym, fee, email, socials, and the optional
  * registration webhook here. Save the file and redeploy (or refresh locally).
@@ -8,7 +8,7 @@
  */
 
 export const siteConfig = {
-  name: "Hajduk Lions Spring AAU",
+  name: "Hajduk Lions AAU",
   shortName: "HAJDUK LIONS",
   legalName: "Hajduk Lions LLC",
   tagline: "Boys U14 & U17 Travel Basketball • Lynchburg, VA",
@@ -218,7 +218,7 @@ export const siteConfig = {
   about: {
     heading: "About Us",
     intro:
-      "Hajduk Lions Spring AAU is a boys travel basketball program in Lynchburg, VA. Program Director Darko Sedlar leads a four-coach staff focused on U14 and U17 player development and regional competition.",
+      "Hajduk Lions AAU is a boys travel basketball program in Lynchburg, VA. Program Director Darko Sedlar leads a four-coach staff focused on U14 and U17 player development and regional competition.",
     staff: [
       {
         name: "Darko Sedlar",
@@ -343,7 +343,7 @@ export const siteConfig = {
   sponsorships: {
     href: "/sponsorships",
     navLabel: "Sponsorships",
-    headline: "Partner With Hajduk Lions Spring AAU",
+    headline: "Partner With Hajduk Lions AAU",
     pitch:
       "Local Lynchburg and Central Virginia businesses can put their name in front of high-visibility family foot traffic at the 32-team, 3-court Lynchburg Spring Classic (March 20–21, 2027), then carry that brand across 6 Spring 2027 tournaments — the Lynchburg Spring Classic plus 5 Big Shots events in Virginia and North Carolina — worn by our U14 and U17 travel rosters and featured on hajduklions.com and social media.",
     tiers: [

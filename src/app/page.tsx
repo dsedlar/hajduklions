@@ -48,7 +48,7 @@ export default function Home() {
             </p>
             <h1 className="font-display text-5xl leading-[0.92] tracking-wide text-paper sm:text-6xl lg:text-7xl">
               HAJDUK LIONS
-              <span className="mt-2 block text-crimson">SPRING AAU</span>
+              <span className="mt-2 block text-crimson">AAU</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/85 sm:text-xl">
               {siteConfig.tagline}
@@ -336,7 +336,7 @@ export default function Home() {
           <>
             Primary tryouts are {siteConfig.tryouts.primary.date}. Makeup tryouts
             are {siteConfig.tryouts.makeup.date}. Register a U14 or U17 player
-            for Hajduk Lions Spring AAU, or email{" "}
+            for Hajduk Lions AAU, or email{" "}
             <EmailLink
               email={siteConfig.emails.tryouts}
               subject="Hajduk Lions Spring 2027 tryout question"
@@ -416,7 +416,7 @@ export default function Home() {
                 <dd className="mt-1 text-lg">
                   <EmailLink
                     email={siteConfig.emails.sponsors}
-                    subject="Hajduk Lions Spring AAU sponsorship inquiry"
+                    subject="Hajduk Lions AAU sponsorship inquiry"
                     className="text-paper underline underline-offset-4 hover:no-underline"
                   />
                 </dd>

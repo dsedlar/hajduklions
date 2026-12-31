@@ -16,7 +16,7 @@ export default function FaqPage() {
   const faqEmail = siteConfig.emails.general;
   const mailto = mailtoHref(
     faqEmail,
-    "Hajduk Lions Spring AAU parent question",
+    "Hajduk Lions AAU parent question",
   );
 
   return (
@@ -33,7 +33,7 @@ export default function FaqPage() {
             {siteConfig.faq.intro}{" "}
             <EmailLink
               email={faqEmail}
-              subject="Hajduk Lions Spring AAU parent question"
+              subject="Hajduk Lions AAU parent question"
               className="font-semibold text-paper underline-offset-4 hover:underline"
             />
             .
