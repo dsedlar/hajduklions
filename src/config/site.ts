@@ -251,13 +251,13 @@ export const siteConfig = {
       },
       {
         name: "Dexter Harris",
-        role: "U17 Head Coach",
+        role: "U14 Head Coach",
         /** Replace with the published coach bio before launch. */
         bio: "Bio coming soon.",
       },
       {
-        name: "Darnell Davis",
-        role: "U14 Head Coach",
+        name: "Davis Darnell",
+        role: "U17 Head Coach",
         /** Replace with the published coach bio before launch. */
         bio: "Bio coming soon.",
       },
