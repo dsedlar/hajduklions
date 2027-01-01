@@ -49,6 +49,18 @@ export function Footer() {
             >
               {siteConfig.faq.navLabel}
             </Link>
+            <Link
+              href={siteConfig.refundPolicy.href}
+              className="text-paper underline-offset-4 hover:underline"
+            >
+              {siteConfig.refundPolicy.navLabel}
+            </Link>
+            <Link
+              href={siteConfig.privacyPolicy.href}
+              className="text-paper underline-offset-4 hover:underline"
+            >
+              {siteConfig.privacyPolicy.navLabel}
+            </Link>
           </p>
           {socials.length > 0 ? (
             <p className="mt-2 flex flex-wrap gap-3">

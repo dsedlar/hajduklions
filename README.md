@@ -31,6 +31,7 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
 - Sponsorship tiers, gear add-ons, the advertising disclosure, and Sponsor a Lion player scholarship tiers
 - Parent FAQ answers for tryouts, tuition, commitment, and communication
+- Refund Policy at `/refund-policy` and Privacy Policy at `/privacy-policy`
 - About Us staff names, roles, card summaries, and full coach bios
 - Public contact emails:
   - General / footer / FAQ / main contact: `info@hajduklions.com`

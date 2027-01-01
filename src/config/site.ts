@@ -264,6 +264,16 @@ export const siteConfig = {
     ],
   },
 
+  refundPolicy: {
+    href: "/refund-policy",
+    navLabel: "Refund Policy",
+  },
+
+  privacyPolicy: {
+    href: "/privacy-policy",
+    navLabel: "Privacy Policy",
+  },
+
   faq: {
     href: "/faq",
     navLabel: "FAQ",
