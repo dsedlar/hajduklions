@@ -24,7 +24,7 @@ export const siteConfig = {
     general: "info@hajduklions.com",
     tryouts: "tryouts@hajduklions.com",
     sponsors: "sponsors@hajduklions.com",
-    tournaments: "tournaments@hajduklions.com",
+    tournaments: "tournament@hajduklions.com",
     coach: "coach@hajduklions.com",
   },
   contactEmail: "info@hajduklions.com",
@@ -262,6 +262,16 @@ export const siteConfig = {
         bio: "Bio coming soon.",
       },
     ],
+  },
+
+  refundPolicy: {
+    href: "/refund-policy",
+    navLabel: "Refund Policy",
+  },
+
+  privacyPolicy: {
+    href: "/privacy-policy",
+    navLabel: "Privacy Policy",
   },
 
   faq: {

@@ -18,5 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/lynchburg-spring-classic` },
     { url: `${base}/sponsorships` },
     { url: `${base}/faq` },
+    { url: `${base}/refund-policy` },
+    { url: `${base}/privacy-policy` },
   ];
 }

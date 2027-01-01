@@ -31,12 +31,13 @@ Open [`src/config/site.ts`](src/config/site.ts). That file holds:
 - Lynchburg Spring Classic event details, format and capacity, team entry fee, optional age-based pricing, and spectator gate
 - Sponsorship tiers, gear add-ons, the advertising disclosure, and Sponsor a Lion player scholarship tiers
 - Parent FAQ answers for tryouts, tuition, commitment, and communication
+- Refund Policy at `/refund-policy` and Privacy Policy at `/privacy-policy`
 - About Us staff names, roles, card summaries, and full coach bios
 - Public contact emails:
   - General / footer / FAQ / main contact: `info@hajduklions.com`
   - Tryouts and registration: `tryouts@hajduklions.com`
   - Sponsorships: `sponsors@hajduklions.com`
-  - Lynchburg Spring Classic team entry: `tournaments@hajduklions.com`
+  - Lynchburg Spring Classic team entry: `tournament@hajduklions.com`
   - Coaching and staff: `coach@hajduklions.com`
   - Keep `billing@` and `darko@` off the public marketing pages
 - Social handles
@@ -89,7 +90,7 @@ Resend is an email API, not a drop-in form webhook. Two clean paths:
 1. Point `REGISTRATION_WEBHOOK_URL` at a small serverless function or Zapier/Make step that receives the JSON and sends mail through Resend.
 2. Or extend `src/app/api/register/route.ts` to call the Resend API with `RESEND_API_KEY` after validation.
 
-Until one of those is live, the confirmation screen still appears and families can follow up at the dedicated public inbox for that form (`tryouts@`, `tournaments@`, or `coach@`).
+Until one of those is live, the confirmation screen still appears and families can follow up at the dedicated public inbox for that form (`tryouts@`, `tournament@`, or `coach@`).
 
 ### Option D — any webhook
 
